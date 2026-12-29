@@ -2,9 +2,23 @@
 
 Loja virtual de alfaiataria feminina, com cara de aplicativo no celular e painel próprio, feita pela [Orvion Web](https://orvionweb.com).
 
-![Página inicial da Vincelle no computador e no celular](docs/vincelle.webp)
+## [Abrir a loja: decristony.github.io/Vincelle](https://decristony.github.io/Vincelle/)
+
+[![Página inicial da Vincelle no computador e no celular](docs/vincelle.webp)](https://decristony.github.io/Vincelle/)
 
 > A Vincelle é uma marca fictícia, criada para demonstração. Nada é vendido, e clientes e pedidos dos prints são inventados.
+
+## Acessos de demonstração
+
+| Área | Link | Usuário | Senha |
+|---|---|---|---|
+| Loja | [decristony.github.io/Vincelle](https://decristony.github.io/Vincelle/) | não precisa | não precisa |
+| Área do cliente | [decristony.github.io/Vincelle/conta](https://decristony.github.io/Vincelle/conta/) | `user` | `user` |
+| Painel do administrador | [decristony.github.io/Vincelle/admin](https://decristony.github.io/Vincelle/admin/) | `admin` | `admin` |
+
+Estes acessos só existem na demonstração, que roda inteira no navegador: a compra vai até a sacola, e o que for mudado no painel não passa para a loja. Na versão completa, abaixo, tudo funciona de verdade.
+
+## A marca
 
 O nome junta **vinco**, a dobra que dá o caimento da calça, com **elle**, que é ela em francês. O V da logo é a lapela de um blazer.
 
@@ -79,6 +93,10 @@ ADMIN_EMAIL=voce@exemplo.com ADMIN_PASSWORD=sua-senha node clients/vincelle/cata
 Copie `apps/storefront/.env.template` para `apps/storefront/.env.local`, preencha a chave que o `setup:store` mostrou e rode `npm run dev -w apps/storefront` (loja em http://localhost:8000). O pagamento que vem ligado é de teste.
 
 Depois de publicar, rode `node aquecer.mjs https://endereco-da-loja`: ele visita as páginas e as fotos, para a primeira visita já ser rápida.
+
+## Gerar a demonstração
+
+`npm run demo -w apps/storefront` cria o site estático em `apps/storefront/demo/site`, com a loja, a área do cliente e o painel. Ele é publicado na branch `gh-pages`.
 
 ## Fotos
 

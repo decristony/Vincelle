@@ -10,7 +10,8 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "node --test --experimental-strip-types src/**/*.test.ts",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "demo": "node demo/gerar.mjs"
   },
   "dependencies": {
     "@medusajs/js-sdk": "2.23.2",

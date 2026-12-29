@@ -21,7 +21,7 @@
   body { line-height: 1.5; font-size: 16px; }
   :focus-visible { outline: 2px solid var(--argila); outline-offset: 3px; }
   .sf-display, .sf-heading { font-weight: 600; letter-spacing: -.02em; text-wrap: balance; }
-  .sf-display { line-height: 1.04; }
+  .sf-display { line-height: 1.12; }
   .sf-heading { line-height: 1.15; }
   .sf-btn { min-height: 48px; padding-inline: 20px; font-size: 15px; font-weight: 500; transition: background-color .2s; }
   .sf-btn:hover { filter: none; background: var(--argila); color: #f7f5f1; }
@@ -84,7 +84,7 @@
   .ed-wall-veil { position: absolute; inset: 0; background: rgb(247 245 241 / .95); backdrop-filter: blur(4px); mask-image: radial-gradient(max(80vw, 320px) 292px, #000 32%, rgb(0 0 0 / .94) 52%, transparent 100%); pointer-events: none; }
   .ed-wall-copy { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; max-width: 520px; margin: auto; padding-inline: 20px; text-align: center; pointer-events: none; }
   .ed-wall-copy a { pointer-events: auto; }
-  .ed-wall-copy h1 { margin-block: 18px; font-size: clamp(46px, 14.5vw, 72px); line-height: .94; letter-spacing: -.035em; }
+  .ed-wall-copy h1 { margin-block: 10px 12px; font-size: clamp(46px, 14.5vw, 72px); line-height: 1.12; letter-spacing: -.035em; }
   .ed-wall-copy > p:not(.ed-season) { max-width: 316px; color: var(--sf-muted); font-size: 14px; text-wrap: balance; }
   .ed-wall-copy > div { display: flex; flex-direction: column; align-items: center; gap: 8px; margin-top: 20px; }
   .ed-season { display: flex; align-items: center; gap: 16px; color: var(--argila); font-size: 14px; }
@@ -468,7 +468,7 @@
     .ed-wall-flat i { width: 312px; height: 388px; background-image: var(--mural-g); }
     .ed-wall-veil { background: rgb(247 245 241 / .94); mask-image: radial-gradient(552px 304px, #000 28%, rgb(0 0 0 / .9) 46%, transparent 100%); }
     .ed-wall-copy { max-width: 664px; }
-    .ed-wall-copy h1 { margin-block: 20px; font-size: clamp(64px, 7vw, 104px); line-height: .92; }
+    .ed-wall-copy h1 { margin-block: 4px 8px; font-size: clamp(64px, 7vw, 104px); line-height: 1.12; }
     .ed-wall-copy > p:not(.ed-season) { max-width: 420px; font-size: 16px; }
     .ed-wall-copy > div { flex-direction: row; gap: 24px; margin-top: 28px; }
     :is(.ed-collection, .ed-looks, .ed-craft) { padding-inline: 40px; }

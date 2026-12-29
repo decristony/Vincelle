@@ -1,0 +1,2 @@
+export const deviceSizes = [640, 828, 1080, 1440, 1920, 2560]
+export const imageSizes = [128, 256, 384]

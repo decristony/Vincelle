@@ -10,3 +10,7 @@ playwright-report/
 
 # Pastas de build por marca (NEXT_DIST_DIR)
 .next-*/
+
+# Demonstração estática (npm run demo)
+.demo/
+demo/site/

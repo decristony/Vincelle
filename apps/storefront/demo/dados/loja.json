@@ -1,0 +1,4061 @@
+{
+ "regions": [
+  {
+   "id": "reg_01MAYV3CS0KEM181JK8TQCT7GN",
+   "name": "Brasil",
+   "currency_code": "brl",
+   "countries": [
+    {
+     "iso_2": "br"
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "prod_01MB106K3N0DAZFD5EQ28QX8BK",
+   "handle": "blazer-xadrez",
+   "title": "Blazer Telhado",
+   "subtitle": null,
+   "description": "Xadrez escuro e discreto, com dois botões e bolso com aba.\n\nO corte é reto, emprestado do guarda-roupa masculino.",
+   "thumbnail": "/fotos/01_1500.webp",
+   "material": null,
+   "created_at": "2026-12-29T13:35:25.838Z",
+   "collection_id": null,
+   "metadata": {
+    "cor": "Marrom xadrez",
+    "cor_hex": "#4a352c",
+    "referencia": "013"
+   },
+   "collection": null,
+   "images": [
+    {
+     "id": "img_01MB106TMD49HMH6VMARDXFFS8",
+     "url": "/fotos/01_1500.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MB106TMDGH1WRP3PQPN2Z6HM",
+     "url": "/fotos/02_1500.webp",
+     "rank": 1
+    },
+    {
+     "id": "img_01MB106TMD60CCTXXJ0QYJNE0A",
+     "url": "/fotos/03_1500.webp",
+     "rank": 2
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MB106K3PJ1F9E636BJJNM422",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "PP"
+      },
+      {
+       "value": "P"
+      },
+      {
+       "value": "M"
+      },
+      {
+       "value": "G"
+      },
+      {
+       "value": "GG"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MB106JECW6HE727JXBFC6VXN",
+     "name": "Blazers",
+     "handle": "blazers"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MB106KKKYNFYND5MD6DM3QBG",
+     "title": "PP",
+     "sku": "VC013-PP",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 2,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PJ1F9E636BJJNM422",
+       "value": "PP"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/01_1500.webp"
+      },
+      {
+       "url": "/fotos/02_1500.webp"
+      },
+      {
+       "url": "/fotos/03_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1390,
+      "original_amount": 1690,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKMF7FPDWQQG432KR02",
+     "title": "P",
+     "sku": "VC013-P",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 3,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PJ1F9E636BJJNM422",
+       "value": "P"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/01_1500.webp"
+      },
+      {
+       "url": "/fotos/02_1500.webp"
+      },
+      {
+       "url": "/fotos/03_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1390,
+      "original_amount": 1690,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKMR7HPWTRJXCDHB99J",
+     "title": "M",
+     "sku": "VC013-M",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PJ1F9E636BJJNM422",
+       "value": "M"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/01_1500.webp"
+      },
+      {
+       "url": "/fotos/02_1500.webp"
+      },
+      {
+       "url": "/fotos/03_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1390,
+      "original_amount": 1690,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKMV375Y0WSPJWJKXDR",
+     "title": "G",
+     "sku": "VC013-G",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 2,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PJ1F9E636BJJNM422",
+       "value": "G"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/01_1500.webp"
+      },
+      {
+       "url": "/fotos/02_1500.webp"
+      },
+      {
+       "url": "/fotos/03_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1390,
+      "original_amount": 1690,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKM8W75E7WZ4QBA1NVB",
+     "title": "GG",
+     "sku": "VC013-GG",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 2,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PJ1F9E636BJJNM422",
+       "value": "GG"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/01_1500.webp"
+      },
+      {
+       "url": "/fotos/02_1500.webp"
+      },
+      {
+       "url": "/fotos/03_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1390,
+      "original_amount": 1690,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MB106K3NCRYV73J7NH2G2H47",
+   "handle": "blusa-pregas",
+   "title": "Blusa Botoeira",
+   "subtitle": null,
+   "description": "Pregas costuradas na frente e babado estreito em volta dos botões.\n\nO mesmo babado fecha o punho.",
+   "thumbnail": "/fotos/04_1500.webp",
+   "material": null,
+   "created_at": "2026-12-29T13:35:25.838Z",
+   "collection_id": "pcol_01MB106JP5HWXJ4Y7TQF6CVNRB",
+   "metadata": {
+    "cor": "Marfim",
+    "cor_hex": "#d9c8a8",
+    "referencia": "014"
+   },
+   "collection": {
+    "id": "pcol_01MB106JP5HWXJ4Y7TQF6CVNRB",
+    "title": "Caramelo dos pés à cabeça",
+    "handle": "look-mercado"
+   },
+   "images": [
+    {
+     "id": "img_01MB106TVV15352HKXF457VB54",
+     "url": "/fotos/04_1500.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MB106TVV2H0BCR86MHVCQZSZ",
+     "url": "/fotos/05_1500.webp",
+     "rank": 1
+    },
+    {
+     "id": "img_01MB106TVVZ7K9YWJ87TJM494W",
+     "url": "/fotos/06_1500.webp",
+     "rank": 2
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MB106K3PN0CH7BTCZ4GSH3PY",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "PP"
+      },
+      {
+       "value": "P"
+      },
+      {
+       "value": "M"
+      },
+      {
+       "value": "G"
+      },
+      {
+       "value": "GG"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MB106JGD9RP8WXNVXHTN30FQ",
+     "name": "Camisas",
+     "handle": "camisas"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MB106KKJFEKQ3FQD3RD8XDDQ",
+     "title": "PP",
+     "sku": "VC014-PP",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 3,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PN0CH7BTCZ4GSH3PY",
+       "value": "PP"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/04_1500.webp"
+      },
+      {
+       "url": "/fotos/05_1500.webp"
+      },
+      {
+       "url": "/fotos/06_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 890,
+      "original_amount": 890,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKJEZJEZ358R8QGQ1XK",
+     "title": "P",
+     "sku": "VC014-P",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PN0CH7BTCZ4GSH3PY",
+       "value": "P"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/04_1500.webp"
+      },
+      {
+       "url": "/fotos/05_1500.webp"
+      },
+      {
+       "url": "/fotos/06_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 890,
+      "original_amount": 890,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKK2AWPGP349SJXBSW5",
+     "title": "M",
+     "sku": "VC014-M",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PN0CH7BTCZ4GSH3PY",
+       "value": "M"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/04_1500.webp"
+      },
+      {
+       "url": "/fotos/05_1500.webp"
+      },
+      {
+       "url": "/fotos/06_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 890,
+      "original_amount": 890,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKKZ9H3W2CQYE0FJ3GN",
+     "title": "G",
+     "sku": "VC014-G",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 3,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PN0CH7BTCZ4GSH3PY",
+       "value": "G"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/04_1500.webp"
+      },
+      {
+       "url": "/fotos/05_1500.webp"
+      },
+      {
+       "url": "/fotos/06_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 890,
+      "original_amount": 890,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKKW6KBJBWFWC7ZTXDN",
+     "title": "GG",
+     "sku": "VC014-GG",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 2,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PN0CH7BTCZ4GSH3PY",
+       "value": "GG"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/04_1500.webp"
+      },
+      {
+       "url": "/fotos/05_1500.webp"
+      },
+      {
+       "url": "/fotos/06_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 890,
+      "original_amount": 890,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MB106K3NG8JHY9FX96JJ6K4Y",
+   "handle": "pantalona-bronze",
+   "title": "Pantalona Galeria",
+   "subtitle": null,
+   "description": "Perna larga desde o quadril e barra que cobre o sapato.\n\nTem o mesmo tecido de brilho baixo do Blazer Galeria.",
+   "thumbnail": "/fotos/07_1500.webp",
+   "material": null,
+   "created_at": "2026-12-29T13:35:25.837Z",
+   "collection_id": "pcol_01MB106JJQT1FXPMD98P1EVEAX",
+   "metadata": {
+    "cor": "Bronze",
+    "cor_hex": "#7d685b",
+    "marcador": "49,74",
+    "referencia": "015"
+   },
+   "collection": {
+    "id": "pcol_01MB106JJQT1FXPMD98P1EVEAX",
+    "title": "Conjunto de galeria",
+    "handle": "look-galeria"
+   },
+   "images": [
+    {
+     "id": "img_01MB106V2Q983ZWQYEJEVXFTY8",
+     "url": "/fotos/07_1500.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MB106V2Q6KW0YV9JX8Z6X8TM",
+     "url": "/fotos/08_1500.webp",
+     "rank": 1
+    },
+    {
+     "id": "img_01MB106V2Q3YV78YS4RDN83D7H",
+     "url": "/fotos/09_1500.webp",
+     "rank": 2
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MB106K3PFVNKHFS2VWDEXHHS",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "PP"
+      },
+      {
+       "value": "P"
+      },
+      {
+       "value": "M"
+      },
+      {
+       "value": "G"
+      },
+      {
+       "value": "GG"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MB106JFJ4CABFK5Q7JAFTA52",
+     "name": "Calças e saias",
+     "handle": "calcas-e-saias"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MB106KKH4Y8W349JDVZHC70F",
+     "title": "PP",
+     "sku": "VC015-PP",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 2,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PFVNKHFS2VWDEXHHS",
+       "value": "PP"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/07_1500.webp"
+      },
+      {
+       "url": "/fotos/08_1500.webp"
+      },
+      {
+       "url": "/fotos/09_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1190,
+      "original_amount": 1190,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKHMVZ9WPVZD86X0686",
+     "title": "P",
+     "sku": "VC015-P",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PFVNKHFS2VWDEXHHS",
+       "value": "P"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/07_1500.webp"
+      },
+      {
+       "url": "/fotos/08_1500.webp"
+      },
+      {
+       "url": "/fotos/09_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1190,
+      "original_amount": 1190,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKHWYTJ7ENYE5CQVM2R",
+     "title": "M",
+     "sku": "VC015-M",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PFVNKHFS2VWDEXHHS",
+       "value": "M"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/07_1500.webp"
+      },
+      {
+       "url": "/fotos/08_1500.webp"
+      },
+      {
+       "url": "/fotos/09_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1190,
+      "original_amount": 1190,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKHDE3Z5DHW0B97S0DB",
+     "title": "G",
+     "sku": "VC015-G",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PFVNKHFS2VWDEXHHS",
+       "value": "G"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/07_1500.webp"
+      },
+      {
+       "url": "/fotos/08_1500.webp"
+      },
+      {
+       "url": "/fotos/09_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1190,
+      "original_amount": 1190,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKJVMPRHHA9S1F680AV",
+     "title": "GG",
+     "sku": "VC015-GG",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 2,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PFVNKHFS2VWDEXHHS",
+       "value": "GG"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/07_1500.webp"
+      },
+      {
+       "url": "/fotos/08_1500.webp"
+      },
+      {
+       "url": "/fotos/09_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1190,
+      "original_amount": 1190,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MB106K3NKR4MK1QPCCMY25X0",
+   "handle": "casaco-longo",
+   "title": "Casaco Vento",
+   "subtitle": null,
+   "description": "Casaco leve, sem botão, que chega à canela.\n\nA barra tem volume e se move quando você anda.",
+   "thumbnail": "/fotos/10_1500.webp",
+   "material": null,
+   "created_at": "2026-12-29T13:35:25.838Z",
+   "collection_id": null,
+   "metadata": {
+    "cor": "Tabaco",
+    "cor_hex": "#8b5637",
+    "referencia": "011"
+   },
+   "collection": null,
+   "images": [
+    {
+     "id": "img_01MB106T8JA2DD5S08774HN9J4",
+     "url": "/fotos/10_1500.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MB106T8KFC441XQKVQBPJ9JY",
+     "url": "/fotos/11_1500.webp",
+     "rank": 1
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MB106K3P8PBGXVB01X2EQMHV",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "PP"
+      },
+      {
+       "value": "P"
+      },
+      {
+       "value": "M"
+      },
+      {
+       "value": "G"
+      },
+      {
+       "value": "GG"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MB106JC55G42ZGCYE03JDW95",
+     "name": "Casacos",
+     "handle": "casacos"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MB106KKP0R4XWHYS7DA9X3SS",
+     "title": "PP",
+     "sku": "VC011-PP",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 2,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3P8PBGXVB01X2EQMHV",
+       "value": "PP"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/10_1500.webp"
+      },
+      {
+       "url": "/fotos/11_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 2190,
+      "original_amount": 2690,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKPQ2ZX59D2EBZ2G7X3",
+     "title": "P",
+     "sku": "VC011-P",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 3,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3P8PBGXVB01X2EQMHV",
+       "value": "P"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/10_1500.webp"
+      },
+      {
+       "url": "/fotos/11_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 2190,
+      "original_amount": 2690,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKQR1SWRFJBPRXH1W99",
+     "title": "M",
+     "sku": "VC011-M",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 3,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3P8PBGXVB01X2EQMHV",
+       "value": "M"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/10_1500.webp"
+      },
+      {
+       "url": "/fotos/11_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 2190,
+      "original_amount": 2690,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKQN6TK8HHHE0A6K1SF",
+     "title": "G",
+     "sku": "VC011-G",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 2,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3P8PBGXVB01X2EQMHV",
+       "value": "G"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/10_1500.webp"
+      },
+      {
+       "url": "/fotos/11_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 2190,
+      "original_amount": 2690,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKQTMR8DW6JF6A3FEJG",
+     "title": "GG",
+     "sku": "VC011-GG",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 0,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3P8PBGXVB01X2EQMHV",
+       "value": "GG"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/10_1500.webp"
+      },
+      {
+       "url": "/fotos/11_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 2190,
+      "original_amount": 2690,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MB106K3NTYGG001P2A8GZXSX",
+   "handle": "saia-lapis",
+   "title": "Saia Linha",
+   "subtitle": null,
+   "description": "Saia lápis de cintura alta, com cinto forrado do mesmo tecido.\n\nA textura é miúda e o comprimento pede bota ou sapato fechado.",
+   "thumbnail": "/fotos/12_1500.webp",
+   "material": null,
+   "created_at": "2026-12-29T13:35:25.838Z",
+   "collection_id": "pcol_01MB106JQ51S4JWSQD0TARB0JF",
+   "metadata": {
+    "cor": "Malva",
+    "cor_hex": "#7d6966",
+    "referencia": "012"
+   },
+   "collection": {
+    "id": "pcol_01MB106JQ51S4JWSQD0TARB0JF",
+    "title": "Casaco de rua",
+    "handle": "look-alameda"
+   },
+   "images": [
+    {
+     "id": "img_01MB106TEG53KXBRKA65JZYRYY",
+     "url": "/fotos/12_1500.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MB106TEGY1QRYHXM5HEXGER6",
+     "url": "/fotos/13_1500.webp",
+     "rank": 1
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MB106K3PAMNQTF19092KXJ14",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "PP"
+      },
+      {
+       "value": "P"
+      },
+      {
+       "value": "M"
+      },
+      {
+       "value": "G"
+      },
+      {
+       "value": "GG"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MB106JFJ4CABFK5Q7JAFTA52",
+     "name": "Calças e saias",
+     "handle": "calcas-e-saias"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MB106KKNFZJ6JRZJNQ284HMQ",
+     "title": "PP",
+     "sku": "VC012-PP",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 3,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PAMNQTF19092KXJ14",
+       "value": "PP"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/12_1500.webp"
+      },
+      {
+       "url": "/fotos/13_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 790,
+      "original_amount": 790,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKNSVFH53S85MADV2S1",
+     "title": "P",
+     "sku": "VC012-P",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PAMNQTF19092KXJ14",
+       "value": "P"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/12_1500.webp"
+      },
+      {
+       "url": "/fotos/13_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 790,
+      "original_amount": 790,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKNAZJN4MRCAZFCPQBE",
+     "title": "M",
+     "sku": "VC012-M",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 6,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PAMNQTF19092KXJ14",
+       "value": "M"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/12_1500.webp"
+      },
+      {
+       "url": "/fotos/13_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 790,
+      "original_amount": 790,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKPWZCV0V18JAJW324P",
+     "title": "G",
+     "sku": "VC012-G",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PAMNQTF19092KXJ14",
+       "value": "G"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/12_1500.webp"
+      },
+      {
+       "url": "/fotos/13_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 790,
+      "original_amount": 790,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKPY03G4RV4EXTF8BTR",
+     "title": "GG",
+     "sku": "VC012-GG",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 3,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PAMNQTF19092KXJ14",
+       "value": "GG"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/12_1500.webp"
+      },
+      {
+       "url": "/fotos/13_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 790,
+      "original_amount": 790,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MB106K3NYBV3D11YD88J4JHP",
+   "handle": "tricot-tranca",
+   "title": "Tricô Trança",
+   "subtitle": null,
+   "description": "Tranças grossas, gola alta e manga ampla.\n\nÉ a peça mais pesada da coleção. Pede o resto do look bem simples.",
+   "thumbnail": "/fotos/14_1500.webp",
+   "material": null,
+   "created_at": "2026-12-29T13:35:25.837Z",
+   "collection_id": "pcol_01MB106JN8Q9K004KTRB18S6KA",
+   "metadata": {
+    "cor": "Palha",
+    "cor_hex": "#cbb377",
+    "referencia": "016"
+   },
+   "collection": {
+    "id": "pcol_01MB106JN8Q9K004KTRB18S6KA",
+    "title": "Camisa branca, calça larga",
+    "handle": "look-estudio"
+   },
+   "images": [
+    {
+     "id": "img_01MB106V8QC2T2RKZBKH45187C",
+     "url": "/fotos/14_1500.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MB106V8RVQNXDPSYST1BDC2P",
+     "url": "/fotos/15_1500.webp",
+     "rank": 1
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MB106K3PJS9GQ7BHQ1BN9D0C",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "PP"
+      },
+      {
+       "value": "P"
+      },
+      {
+       "value": "M"
+      },
+      {
+       "value": "G"
+      },
+      {
+       "value": "GG"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MB106JH9PPXKMXDR0JB0YRJZ",
+     "name": "Tricôs",
+     "handle": "tricos"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MB106KKFT9N30D0NC21ZNF2E",
+     "title": "PP",
+     "sku": "VC016-PP",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 0,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PJS9GQ7BHQ1BN9D0C",
+       "value": "PP"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/14_1500.webp"
+      },
+      {
+       "url": "/fotos/15_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 990,
+      "original_amount": 990,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKFMAYPPYASTB4VNCA2",
+     "title": "P",
+     "sku": "VC016-P",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 0,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PJS9GQ7BHQ1BN9D0C",
+       "value": "P"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/14_1500.webp"
+      },
+      {
+       "url": "/fotos/15_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 990,
+      "original_amount": 990,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKGWJFW0VR2TGVE0A03",
+     "title": "M",
+     "sku": "VC016-M",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 0,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PJS9GQ7BHQ1BN9D0C",
+       "value": "M"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/14_1500.webp"
+      },
+      {
+       "url": "/fotos/15_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 990,
+      "original_amount": 990,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKG613QJ6RY3Y1KECS7",
+     "title": "G",
+     "sku": "VC016-G",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 0,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PJS9GQ7BHQ1BN9D0C",
+       "value": "G"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/14_1500.webp"
+      },
+      {
+       "url": "/fotos/15_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 990,
+      "original_amount": 990,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKGJEBGZ6GMMJHKX55C",
+     "title": "GG",
+     "sku": "VC016-GG",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 0,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3PJS9GQ7BHQ1BN9D0C",
+       "value": "GG"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/14_1500.webp"
+      },
+      {
+       "url": "/fotos/15_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 990,
+      "original_amount": 990,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MB106K3P0C42P618Z2ZE3GBS",
+   "handle": "trench",
+   "title": "Trench Plataforma",
+   "subtitle": null,
+   "description": "Trench longo, abaixo do joelho, com pala nas costas e cinto do mesmo tecido.\n\nA manga é larga e cabe um blazer por baixo.",
+   "thumbnail": "/fotos/16_1500.webp",
+   "material": null,
+   "created_at": "2026-12-29T13:35:25.838Z",
+   "collection_id": null,
+   "metadata": {
+    "cor": "Areia escura",
+    "cor_hex": "#8d7160",
+    "referencia": "005"
+   },
+   "collection": null,
+   "images": [
+    {
+     "id": "img_01MB106S7MFD9GF7YDHZ2MRXN1",
+     "url": "/fotos/16_1500.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MB106S7MSSZAPQZ7VBNPHFTC",
+     "url": "/fotos/17_1500.webp",
+     "rank": 1
+    },
+    {
+     "id": "img_01MB106S7M1PPCR4RJB8FRHTYD",
+     "url": "/fotos/18_1500.webp",
+     "rank": 2
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MB106K3QSADC5SE9A2CT8KGD",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "PP"
+      },
+      {
+       "value": "P"
+      },
+      {
+       "value": "M"
+      },
+      {
+       "value": "G"
+      },
+      {
+       "value": "GG"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MB106JC55G42ZGCYE03JDW95",
+     "name": "Casacos",
+     "handle": "casacos"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MB106KKYMM5B0MTCQ19TW90H",
+     "title": "P",
+     "sku": "VC005-P",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 3,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QSADC5SE9A2CT8KGD",
+       "value": "P"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/16_1500.webp"
+      },
+      {
+       "url": "/fotos/17_1500.webp"
+      },
+      {
+       "url": "/fotos/18_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 2490,
+      "original_amount": 2490,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKYVVYCPTPCFVGVP3F9",
+     "title": "PP",
+     "sku": "VC005-PP",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 2,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QSADC5SE9A2CT8KGD",
+       "value": "PP"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/16_1500.webp"
+      },
+      {
+       "url": "/fotos/17_1500.webp"
+      },
+      {
+       "url": "/fotos/18_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 2490,
+      "original_amount": 2490,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKY50SB5XHRH4EFPSA9",
+     "title": "M",
+     "sku": "VC005-M",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QSADC5SE9A2CT8KGD",
+       "value": "M"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/16_1500.webp"
+      },
+      {
+       "url": "/fotos/17_1500.webp"
+      },
+      {
+       "url": "/fotos/18_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 2490,
+      "original_amount": 2490,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKZSCTSTH7J08RTZ0GN",
+     "title": "G",
+     "sku": "VC005-G",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 3,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QSADC5SE9A2CT8KGD",
+       "value": "G"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/16_1500.webp"
+      },
+      {
+       "url": "/fotos/17_1500.webp"
+      },
+      {
+       "url": "/fotos/18_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 2490,
+      "original_amount": 2490,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKZVC9AX0ECQ3FE2B1Z",
+     "title": "GG",
+     "sku": "VC005-GG",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 2,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QSADC5SE9A2CT8KGD",
+       "value": "GG"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/16_1500.webp"
+      },
+      {
+       "url": "/fotos/17_1500.webp"
+      },
+      {
+       "url": "/fotos/18_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 2490,
+      "original_amount": 2490,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MB106K3P3A28NAWXFQ5MRM1Y",
+   "handle": "calca-pregas",
+   "title": "Calça Estúdio",
+   "subtitle": null,
+   "description": "Cós franzido, pregas e perna bem larga.\n\nO tecido é leve e acompanha o passo. Dá para sentar o dia inteiro.",
+   "thumbnail": "/fotos/19_1500.webp",
+   "material": null,
+   "created_at": "2026-12-29T13:35:25.838Z",
+   "collection_id": "pcol_01MB106JN8Q9K004KTRB18S6KA",
+   "metadata": {
+    "cor": "Cinza malva",
+    "novo": "sim",
+    "cor_hex": "#a0928c",
+    "marcador": "33,64",
+    "referencia": "008"
+   },
+   "collection": {
+    "id": "pcol_01MB106JN8Q9K004KTRB18S6KA",
+    "title": "Camisa branca, calça larga",
+    "handle": "look-estudio"
+   },
+   "images": [
+    {
+     "id": "img_01MB106SR2WY8AX2C4PXFG87SF",
+     "url": "/fotos/19_1500.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MB106SR23HZMXZKWCM3MAQSS",
+     "url": "/fotos/20_1500.webp",
+     "rank": 1
+    },
+    {
+     "id": "img_01MB106SR2MYC96QF6CZ40NJEE",
+     "url": "/fotos/21_1500.webp",
+     "rank": 2
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MB106K3QE9B7Z505C1CCKEPQ",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "PP"
+      },
+      {
+       "value": "P"
+      },
+      {
+       "value": "M"
+      },
+      {
+       "value": "G"
+      },
+      {
+       "value": "GG"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MB106JFJ4CABFK5Q7JAFTA52",
+     "name": "Calças e saias",
+     "handle": "calcas-e-saias"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MB106KKTES40VEVSN99VBMSG",
+     "title": "PP",
+     "sku": "VC008-PP",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QE9B7Z505C1CCKEPQ",
+       "value": "PP"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/19_1500.webp"
+      },
+      {
+       "url": "/fotos/20_1500.webp"
+      },
+      {
+       "url": "/fotos/21_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 890,
+      "original_amount": 890,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKVBSB07PMXKS0CDK1M",
+     "title": "P",
+     "sku": "VC008-P",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 6,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QE9B7Z505C1CCKEPQ",
+       "value": "P"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/19_1500.webp"
+      },
+      {
+       "url": "/fotos/20_1500.webp"
+      },
+      {
+       "url": "/fotos/21_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 890,
+      "original_amount": 890,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKVP3474V9YFHNTJKB9",
+     "title": "M",
+     "sku": "VC008-M",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 7,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QE9B7Z505C1CCKEPQ",
+       "value": "M"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/19_1500.webp"
+      },
+      {
+       "url": "/fotos/20_1500.webp"
+      },
+      {
+       "url": "/fotos/21_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 890,
+      "original_amount": 890,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKVDHX817RW7TD1CCX8",
+     "title": "G",
+     "sku": "VC008-G",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QE9B7Z505C1CCKEPQ",
+       "value": "G"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/19_1500.webp"
+      },
+      {
+       "url": "/fotos/20_1500.webp"
+      },
+      {
+       "url": "/fotos/21_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 890,
+      "original_amount": 890,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKVW7ZFMFG0EXQCCBDX",
+     "title": "GG",
+     "sku": "VC008-GG",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 3,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QE9B7Z505C1CCKEPQ",
+       "value": "GG"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/19_1500.webp"
+      },
+      {
+       "url": "/fotos/20_1500.webp"
+      },
+      {
+       "url": "/fotos/21_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 890,
+      "original_amount": 890,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MB106K3P8RDAX1MMX599KV8N",
+   "handle": "camisa-crua",
+   "title": "Camisa Varanda",
+   "subtitle": null,
+   "description": "Camisa ampla, com bolso no peito e punho largo.\n\nUse fechada até em cima ou aberta sobre uma regata.",
+   "thumbnail": "/fotos/22_1500.webp",
+   "material": null,
+   "created_at": "2026-12-29T13:35:25.838Z",
+   "collection_id": "pcol_01MB106JJQT1FXPMD98P1EVEAX",
+   "metadata": {
+    "cor": "Cru",
+    "cor_hex": "#e8e2d6",
+    "referencia": "003"
+   },
+   "collection": {
+    "id": "pcol_01MB106JJQT1FXPMD98P1EVEAX",
+    "title": "Conjunto de galeria",
+    "handle": "look-galeria"
+   },
+   "images": [
+    {
+     "id": "img_01MB106RV6FWYBVXWJFTNTRYKD",
+     "url": "/fotos/22_1500.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MB106RV6NDZJGTSXB55PV5KD",
+     "url": "/fotos/23_1500.webp",
+     "rank": 1
+    },
+    {
+     "id": "img_01MB106RV6YCABWW310P14N3K8",
+     "url": "/fotos/24_1500.webp",
+     "rank": 2
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MB106K3Q1VP2PN1MRSN94EXE",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "PP"
+      },
+      {
+       "value": "P"
+      },
+      {
+       "value": "M"
+      },
+      {
+       "value": "G"
+      },
+      {
+       "value": "GG"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MB106JGD9RP8WXNVXHTN30FQ",
+     "name": "Camisas",
+     "handle": "camisas"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MB106KM0NSND95T7CM5H2NGH",
+     "title": "PP",
+     "sku": "VC003-PP",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 6,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3Q1VP2PN1MRSN94EXE",
+       "value": "PP"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/22_1500.webp"
+      },
+      {
+       "url": "/fotos/23_1500.webp"
+      },
+      {
+       "url": "/fotos/24_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 690,
+      "original_amount": 690,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KM0DJ7JY69NCE2SXX69",
+     "title": "P",
+     "sku": "VC003-P",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3Q1VP2PN1MRSN94EXE",
+       "value": "P"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/22_1500.webp"
+      },
+      {
+       "url": "/fotos/23_1500.webp"
+      },
+      {
+       "url": "/fotos/24_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 690,
+      "original_amount": 690,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KM19CE2HX865QG6X5E4",
+     "title": "M",
+     "sku": "VC003-M",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 9,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3Q1VP2PN1MRSN94EXE",
+       "value": "M"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/22_1500.webp"
+      },
+      {
+       "url": "/fotos/23_1500.webp"
+      },
+      {
+       "url": "/fotos/24_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 690,
+      "original_amount": 690,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KM1DDA4429MCG8X9SHT",
+     "title": "G",
+     "sku": "VC003-G",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 7,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3Q1VP2PN1MRSN94EXE",
+       "value": "G"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/22_1500.webp"
+      },
+      {
+       "url": "/fotos/23_1500.webp"
+      },
+      {
+       "url": "/fotos/24_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 690,
+      "original_amount": 690,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KM1RAPQDRSAPFBFPZ47",
+     "title": "GG",
+     "sku": "VC003-GG",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3Q1VP2PN1MRSN94EXE",
+       "value": "GG"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/22_1500.webp"
+      },
+      {
+       "url": "/fotos/23_1500.webp"
+      },
+      {
+       "url": "/fotos/24_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 690,
+      "original_amount": 690,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MB106K3P8WD8JD63A841JJ4V",
+   "handle": "tricot-gola",
+   "title": "Tricô Inverno",
+   "subtitle": null,
+   "description": "Gola alta dobrada e ponto fechado, com toque felpudo.\n\nCorte solto no corpo e justo no punho.",
+   "thumbnail": "/fotos/25_1500.webp",
+   "material": null,
+   "created_at": "2026-12-29T13:35:25.838Z",
+   "collection_id": "pcol_01MB106JQ51S4JWSQD0TARB0JF",
+   "metadata": {
+    "cor": "Cinza quente",
+    "cor_hex": "#8b8378",
+    "referencia": "007"
+   },
+   "collection": {
+    "id": "pcol_01MB106JQ51S4JWSQD0TARB0JF",
+    "title": "Casaco de rua",
+    "handle": "look-alameda"
+   },
+   "images": [
+    {
+     "id": "img_01MB106SJ7B987Z53HE2YV57P7",
+     "url": "/fotos/25_1500.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MB106SJ7H316VT968K4VDG55",
+     "url": "/fotos/26_1500.webp",
+     "rank": 1
+    },
+    {
+     "id": "img_01MB106SJ74TE2PWSHR7T9AAPM",
+     "url": "/fotos/27_1500.webp",
+     "rank": 2
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MB106K3QG5BRRQNZY4ZWD6F4",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "PP"
+      },
+      {
+       "value": "P"
+      },
+      {
+       "value": "M"
+      },
+      {
+       "value": "G"
+      },
+      {
+       "value": "GG"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MB106JH9PPXKMXDR0JB0YRJZ",
+     "name": "Tricôs",
+     "handle": "tricos"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MB106KKWZ498CVT4YNB1RN6G",
+     "title": "PP",
+     "sku": "VC007-PP",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QG5BRRQNZY4ZWD6F4",
+       "value": "PP"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/25_1500.webp"
+      },
+      {
+       "url": "/fotos/26_1500.webp"
+      },
+      {
+       "url": "/fotos/27_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 790,
+      "original_amount": 790,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKW70WGES2KQ0T32EA9",
+     "title": "P",
+     "sku": "VC007-P",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 7,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QG5BRRQNZY4ZWD6F4",
+       "value": "P"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/25_1500.webp"
+      },
+      {
+       "url": "/fotos/26_1500.webp"
+      },
+      {
+       "url": "/fotos/27_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 790,
+      "original_amount": 790,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKWDY8Y2B29X3Z8631M",
+     "title": "M",
+     "sku": "VC007-M",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QG5BRRQNZY4ZWD6F4",
+       "value": "M"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/25_1500.webp"
+      },
+      {
+       "url": "/fotos/26_1500.webp"
+      },
+      {
+       "url": "/fotos/27_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 790,
+      "original_amount": 790,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKWZC6Z7SQHH0VYZND2",
+     "title": "G",
+     "sku": "VC007-G",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 6,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QG5BRRQNZY4ZWD6F4",
+       "value": "G"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/25_1500.webp"
+      },
+      {
+       "url": "/fotos/26_1500.webp"
+      },
+      {
+       "url": "/fotos/27_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 790,
+      "original_amount": 790,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKXR1GSCRM7CJHS68T0",
+     "title": "GG",
+     "sku": "VC007-GG",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 3,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QG5BRRQNZY4ZWD6F4",
+       "value": "GG"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/25_1500.webp"
+      },
+      {
+       "url": "/fotos/26_1500.webp"
+      },
+      {
+       "url": "/fotos/27_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 790,
+      "original_amount": 790,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MB106K3P93KNYHPJZNJM2MC2",
+   "handle": "blazer-bronze",
+   "title": "Blazer Galeria",
+   "subtitle": null,
+   "description": "Gola larga que abre sobre os ombros e cintura marcada pela costura.\n\nO tecido tem brilho baixo, que muda com a luz. Faz conjunto com a Pantalona Galeria.",
+   "thumbnail": "/fotos/28_1500.webp",
+   "material": null,
+   "created_at": "2026-12-29T13:35:25.838Z",
+   "collection_id": "pcol_01MB106JJQT1FXPMD98P1EVEAX",
+   "metadata": {
+    "cor": "Bronze",
+    "novo": "sim",
+    "cor_hex": "#7d685b",
+    "marcador": "50,32",
+    "referencia": "002"
+   },
+   "collection": {
+    "id": "pcol_01MB106JJQT1FXPMD98P1EVEAX",
+    "title": "Conjunto de galeria",
+    "handle": "look-galeria"
+   },
+   "images": [
+    {
+     "id": "img_01MB106RNGJKEJ56NWQ35NQ47K",
+     "url": "/fotos/28_1500.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MB106RNGB8YXMJPR6R8KJJAC",
+     "url": "/fotos/29_1500.webp",
+     "rank": 1
+    },
+    {
+     "id": "img_01MB106RNGYSRZ5RAYBDK1WD1H",
+     "url": "/fotos/30_1500.webp",
+     "rank": 2
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MB106K3QCBQYWGS9N06B8GSQ",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "PP"
+      },
+      {
+       "value": "P"
+      },
+      {
+       "value": "M"
+      },
+      {
+       "value": "G"
+      },
+      {
+       "value": "GG"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MB106JECW6HE727JXBFC6VXN",
+     "name": "Blazers",
+     "handle": "blazers"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MB106KM191FVA9NNK4561RG5",
+     "title": "PP",
+     "sku": "VC002-PP",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 2,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QCBQYWGS9N06B8GSQ",
+       "value": "PP"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/28_1500.webp"
+      },
+      {
+       "url": "/fotos/29_1500.webp"
+      },
+      {
+       "url": "/fotos/30_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1790,
+      "original_amount": 1790,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KM27PH0T136QCBKYDS4",
+     "title": "P",
+     "sku": "VC002-P",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QCBQYWGS9N06B8GSQ",
+       "value": "P"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/28_1500.webp"
+      },
+      {
+       "url": "/fotos/29_1500.webp"
+      },
+      {
+       "url": "/fotos/30_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1790,
+      "original_amount": 1790,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KM2XAHCD1CCRGRK0JF2",
+     "title": "M",
+     "sku": "VC002-M",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QCBQYWGS9N06B8GSQ",
+       "value": "M"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/28_1500.webp"
+      },
+      {
+       "url": "/fotos/29_1500.webp"
+      },
+      {
+       "url": "/fotos/30_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1790,
+      "original_amount": 1790,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KM2ZGXP3SJGXRC0X53Q",
+     "title": "G",
+     "sku": "VC002-G",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 3,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QCBQYWGS9N06B8GSQ",
+       "value": "G"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/28_1500.webp"
+      },
+      {
+       "url": "/fotos/29_1500.webp"
+      },
+      {
+       "url": "/fotos/30_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1790,
+      "original_amount": 1790,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KM2QFE7Q1BBERQPYV0Q",
+     "title": "GG",
+     "sku": "VC002-GG",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 0,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QCBQYWGS9N06B8GSQ",
+       "value": "GG"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/28_1500.webp"
+      },
+      {
+       "url": "/fotos/29_1500.webp"
+      },
+      {
+       "url": "/fotos/30_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1790,
+      "original_amount": 1790,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MB106K3P9YH0Q4QDTASHJCKH",
+   "handle": "blazer-amplo",
+   "title": "Blazer Azulejo",
+   "subtitle": null,
+   "description": "Blazer reto e comprido, com ombro largo e bolso com aba.\n\nServe de casaco leve ou de vestido curto, com cinto.",
+   "thumbnail": "/fotos/31_1500.webp",
+   "material": null,
+   "created_at": "2026-12-29T13:35:25.838Z",
+   "collection_id": null,
+   "metadata": {
+    "cor": "Areia",
+    "cor_hex": "#c0b3a1",
+    "referencia": "009"
+   },
+   "collection": null,
+   "images": [
+    {
+     "id": "img_01MB106SXXPMWRD3JXT89WJ8FT",
+     "url": "/fotos/31_1500.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MB106SXXP1G0PR8N9WDG0MZT",
+     "url": "/fotos/32_1500.webp",
+     "rank": 1
+    },
+    {
+     "id": "img_01MB106SXYXSWD0E6XX8PRJPSB",
+     "url": "/fotos/33_1500.webp",
+     "rank": 2
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MB106K3QPE32WF45E28J0DYZ",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "PP"
+      },
+      {
+       "value": "P"
+      },
+      {
+       "value": "M"
+      },
+      {
+       "value": "G"
+      },
+      {
+       "value": "GG"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MB106JECW6HE727JXBFC6VXN",
+     "name": "Blazers",
+     "handle": "blazers"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MB106KKS51WT18E8Q7BQM1FC",
+     "title": "PP",
+     "sku": "VC009-PP",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 0,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QPE32WF45E28J0DYZ",
+       "value": "PP"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/31_1500.webp"
+      },
+      {
+       "url": "/fotos/32_1500.webp"
+      },
+      {
+       "url": "/fotos/33_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1690,
+      "original_amount": 1690,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKSMR5AN1K6HN6Z0YW9",
+     "title": "P",
+     "sku": "VC009-P",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 3,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QPE32WF45E28J0DYZ",
+       "value": "P"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/31_1500.webp"
+      },
+      {
+       "url": "/fotos/32_1500.webp"
+      },
+      {
+       "url": "/fotos/33_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1690,
+      "original_amount": 1690,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKS89MRQ7F915YAJ066",
+     "title": "M",
+     "sku": "VC009-M",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QPE32WF45E28J0DYZ",
+       "value": "M"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/31_1500.webp"
+      },
+      {
+       "url": "/fotos/32_1500.webp"
+      },
+      {
+       "url": "/fotos/33_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1690,
+      "original_amount": 1690,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKT5CA8RBR3Q5HAR1SS",
+     "title": "G",
+     "sku": "VC009-G",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QPE32WF45E28J0DYZ",
+       "value": "G"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/31_1500.webp"
+      },
+      {
+       "url": "/fotos/32_1500.webp"
+      },
+      {
+       "url": "/fotos/33_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1690,
+      "original_amount": 1690,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKTVM6DAK52074Z178H",
+     "title": "GG",
+     "sku": "VC009-GG",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 3,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QPE32WF45E28J0DYZ",
+       "value": "GG"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/31_1500.webp"
+      },
+      {
+       "url": "/fotos/32_1500.webp"
+      },
+      {
+       "url": "/fotos/33_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1690,
+      "original_amount": 1690,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MB106K3PHRV6FZEXNCK1QAZG",
+   "handle": "calca-caramelo",
+   "title": "Calça Mercado",
+   "subtitle": null,
+   "description": "Cintura alta, vinco na frente e perna reta que abre um pouco na barra.\n\nTem passante para cinto e bolso lateral. Faz conjunto com o Blazer Mercado.",
+   "thumbnail": "/fotos/34_1500.webp",
+   "material": null,
+   "created_at": "2026-12-29T13:35:25.838Z",
+   "collection_id": "pcol_01MB106JP5HWXJ4Y7TQF6CVNRB",
+   "metadata": {
+    "cor": "Caramelo",
+    "cor_hex": "#a9713f",
+    "marcador": "28,73",
+    "referencia": "004"
+   },
+   "collection": {
+    "id": "pcol_01MB106JP5HWXJ4Y7TQF6CVNRB",
+    "title": "Caramelo dos pés à cabeça",
+    "handle": "look-mercado"
+   },
+   "images": [
+    {
+     "id": "img_01MB106S1JHJ2TT13ZW9V18Y6J",
+     "url": "/fotos/34_1500.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MB106S1J5052K1DESZA1A28Z",
+     "url": "/fotos/35_1500.webp",
+     "rank": 1
+    },
+    {
+     "id": "img_01MB106S1KNWT0WAPDF7QMZPSM",
+     "url": "/fotos/36_1500.webp",
+     "rank": 2
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MB106K3Q0WF88QN2FECA2DK2",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "PP"
+      },
+      {
+       "value": "P"
+      },
+      {
+       "value": "M"
+      },
+      {
+       "value": "G"
+      },
+      {
+       "value": "GG"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MB106JFJ4CABFK5Q7JAFTA52",
+     "name": "Calças e saias",
+     "handle": "calcas-e-saias"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MB106KKZ07A1P5TZDVSMCKZF",
+     "title": "PP",
+     "sku": "VC004-PP",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 3,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3Q0WF88QN2FECA2DK2",
+       "value": "PP"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/34_1500.webp"
+      },
+      {
+       "url": "/fotos/35_1500.webp"
+      },
+      {
+       "url": "/fotos/36_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 990,
+      "original_amount": 990,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKZCGH37GAR79S5ZZPD",
+     "title": "P",
+     "sku": "VC004-P",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 6,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3Q0WF88QN2FECA2DK2",
+       "value": "P"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/34_1500.webp"
+      },
+      {
+       "url": "/fotos/35_1500.webp"
+      },
+      {
+       "url": "/fotos/36_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 990,
+      "original_amount": 990,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KM0BV6T70FT5XS51523",
+     "title": "M",
+     "sku": "VC004-M",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 6,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3Q0WF88QN2FECA2DK2",
+       "value": "M"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/34_1500.webp"
+      },
+      {
+       "url": "/fotos/35_1500.webp"
+      },
+      {
+       "url": "/fotos/36_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 990,
+      "original_amount": 990,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KM0XW05HH73GPXKBBZ0",
+     "title": "G",
+     "sku": "VC004-G",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3Q0WF88QN2FECA2DK2",
+       "value": "G"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/34_1500.webp"
+      },
+      {
+       "url": "/fotos/35_1500.webp"
+      },
+      {
+       "url": "/fotos/36_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 990,
+      "original_amount": 990,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KM0BSQWTJAF2FQPJGQ2",
+     "title": "GG",
+     "sku": "VC004-GG",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 3,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3Q0WF88QN2FECA2DK2",
+       "value": "GG"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/34_1500.webp"
+      },
+      {
+       "url": "/fotos/35_1500.webp"
+      },
+      {
+       "url": "/fotos/36_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 990,
+      "original_amount": 990,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MB106K3PMH8WTTXKYQRE00MM",
+   "handle": "camisa-popeline",
+   "title": "Camisa Primeira Hora",
+   "subtitle": null,
+   "description": "Camisa branca de gola firme e punho que dobra sem desmontar.\n\nPode ir para dentro da calça ou com um nó na cintura.",
+   "thumbnail": "/fotos/37_1500.webp",
+   "material": null,
+   "created_at": "2026-12-29T13:35:25.838Z",
+   "collection_id": "pcol_01MB106JN8Q9K004KTRB18S6KA",
+   "metadata": {
+    "cor": "Branco",
+    "cor_hex": "#f4f2ef",
+    "marcador": "62,32",
+    "referencia": "010"
+   },
+   "collection": {
+    "id": "pcol_01MB106JN8Q9K004KTRB18S6KA",
+    "title": "Camisa branca, calça larga",
+    "handle": "look-estudio"
+   },
+   "images": [
+    {
+     "id": "img_01MB106T39TQY10P8119MN0F8Y",
+     "url": "/fotos/37_1500.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MB106T39SNJEB8FJTT6Q4BYB",
+     "url": "/fotos/38_1500.webp",
+     "rank": 1
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MB106K3QZJSPETWDQJMTK3ZV",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "PP"
+      },
+      {
+       "value": "P"
+      },
+      {
+       "value": "M"
+      },
+      {
+       "value": "G"
+      },
+      {
+       "value": "GG"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MB106JGD9RP8WXNVXHTN30FQ",
+     "name": "Camisas",
+     "handle": "camisas"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MB106KKQE7SHMFBJX9FVX0A8",
+     "title": "PP",
+     "sku": "VC010-PP",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 7,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QZJSPETWDQJMTK3ZV",
+       "value": "PP"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/37_1500.webp"
+      },
+      {
+       "url": "/fotos/38_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 590,
+      "original_amount": 590,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKRG0DBX1PMYQZW33HW",
+     "title": "P",
+     "sku": "VC010-P",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 9,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QZJSPETWDQJMTK3ZV",
+       "value": "P"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/37_1500.webp"
+      },
+      {
+       "url": "/fotos/38_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 590,
+      "original_amount": 590,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKRSJS1E8K4A5K9NCGA",
+     "title": "M",
+     "sku": "VC010-M",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 10,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QZJSPETWDQJMTK3ZV",
+       "value": "M"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/37_1500.webp"
+      },
+      {
+       "url": "/fotos/38_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 590,
+      "original_amount": 590,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKR4NFXQXPGS1AZCTYV",
+     "title": "G",
+     "sku": "VC010-G",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QZJSPETWDQJMTK3ZV",
+       "value": "G"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/37_1500.webp"
+      },
+      {
+       "url": "/fotos/38_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 590,
+      "original_amount": 590,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKS455E9Q96ZA0MZSFJ",
+     "title": "GG",
+     "sku": "VC010-GG",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QZJSPETWDQJMTK3ZV",
+       "value": "GG"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/37_1500.webp"
+      },
+      {
+       "url": "/fotos/38_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 590,
+      "original_amount": 590,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MB106K3PP6PTNP73WPE97AT7",
+   "handle": "casaco-camelo",
+   "title": "Casaco Alameda",
+   "subtitle": null,
+   "description": "Casaco na altura do joelho, com lapela larga e dois botões.\n\nTem ombro marcado e bolso embutido na lateral. Fecha por cima de tricô sem apertar.",
+   "thumbnail": "/fotos/39_1500.webp",
+   "material": null,
+   "created_at": "2026-12-29T13:35:25.838Z",
+   "collection_id": "pcol_01MB106JQ51S4JWSQD0TARB0JF",
+   "metadata": {
+    "cor": "Camelo",
+    "novo": "sim",
+    "cor_hex": "#a8713f",
+    "marcador": "60,62",
+    "referencia": "001"
+   },
+   "collection": {
+    "id": "pcol_01MB106JQ51S4JWSQD0TARB0JF",
+    "title": "Casaco de rua",
+    "handle": "look-alameda"
+   },
+   "images": [
+    {
+     "id": "img_01MB106REM2BBJ5PF3VNWPA0XY",
+     "url": "/fotos/39_1500.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MB106REMXMBX5HBKNH2GGBVB",
+     "url": "/fotos/40_1500.webp",
+     "rank": 1
+    },
+    {
+     "id": "img_01MB106REM674BET3DHXV7B4YQ",
+     "url": "/fotos/41_1500.webp",
+     "rank": 2
+    },
+    {
+     "id": "img_01MB106RENJC6HAMN3QEPNZBPX",
+     "url": "/fotos/42_1500.webp",
+     "rank": 3
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MB106K3QTP06NWWH0FP5NGQQ",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "PP"
+      },
+      {
+       "value": "P"
+      },
+      {
+       "value": "M"
+      },
+      {
+       "value": "G"
+      },
+      {
+       "value": "GG"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MB106JC55G42ZGCYE03JDW95",
+     "name": "Casacos",
+     "handle": "casacos"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MB106KM2FZXFQ8WF3ZR9W0KD",
+     "title": "PP",
+     "sku": "VC001-PP",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 3,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QTP06NWWH0FP5NGQQ",
+       "value": "PP"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/39_1500.webp"
+      },
+      {
+       "url": "/fotos/40_1500.webp"
+      },
+      {
+       "url": "/fotos/41_1500.webp"
+      },
+      {
+       "url": "/fotos/42_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 2290,
+      "original_amount": 2290,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KM30SXWE7MSD2ZY7S8K",
+     "title": "P",
+     "sku": "VC001-P",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QTP06NWWH0FP5NGQQ",
+       "value": "P"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/39_1500.webp"
+      },
+      {
+       "url": "/fotos/40_1500.webp"
+      },
+      {
+       "url": "/fotos/41_1500.webp"
+      },
+      {
+       "url": "/fotos/42_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 2290,
+      "original_amount": 2290,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KM3WXSE72G7F4FY67HB",
+     "title": "M",
+     "sku": "VC001-M",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 6,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QTP06NWWH0FP5NGQQ",
+       "value": "M"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/39_1500.webp"
+      },
+      {
+       "url": "/fotos/40_1500.webp"
+      },
+      {
+       "url": "/fotos/41_1500.webp"
+      },
+      {
+       "url": "/fotos/42_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 2290,
+      "original_amount": 2290,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KM3DB7FBFFF7E0NF03H",
+     "title": "G",
+     "sku": "VC001-G",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QTP06NWWH0FP5NGQQ",
+       "value": "G"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/39_1500.webp"
+      },
+      {
+       "url": "/fotos/40_1500.webp"
+      },
+      {
+       "url": "/fotos/41_1500.webp"
+      },
+      {
+       "url": "/fotos/42_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 2290,
+      "original_amount": 2290,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KM3BPREGZWRKD69M872",
+     "title": "GG",
+     "sku": "VC001-GG",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 2,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QTP06NWWH0FP5NGQQ",
+       "value": "GG"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/39_1500.webp"
+      },
+      {
+       "url": "/fotos/40_1500.webp"
+      },
+      {
+       "url": "/fotos/41_1500.webp"
+      },
+      {
+       "url": "/fotos/42_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 2290,
+      "original_amount": 2290,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MB106K3PS2W63JQWER6AN6T8",
+   "handle": "blazer-caramelo",
+   "title": "Blazer Mercado",
+   "subtitle": null,
+   "description": "Blazer acinturado de um botão, com lapela de bico.\n\nA trama aparece de perto. Vai bem sobre jeans e fica completo com a Calça Mercado.",
+   "thumbnail": "/fotos/43_1500.webp",
+   "material": null,
+   "created_at": "2026-12-29T13:35:25.838Z",
+   "collection_id": "pcol_01MB106JP5HWXJ4Y7TQF6CVNRB",
+   "metadata": {
+    "cor": "Caramelo",
+    "cor_hex": "#a9713f",
+    "marcador": "47,44",
+    "referencia": "006"
+   },
+   "collection": {
+    "id": "pcol_01MB106JP5HWXJ4Y7TQF6CVNRB",
+    "title": "Caramelo dos pés à cabeça",
+    "handle": "look-mercado"
+   },
+   "images": [
+    {
+     "id": "img_01MB106SDKJXC2N44746K1B8X6",
+     "url": "/fotos/43_1500.webp",
+     "rank": 0
+    },
+    {
+     "id": "img_01MB106SDMJMKRMGADRPG4YJ6D",
+     "url": "/fotos/44_1500.webp",
+     "rank": 1
+    },
+    {
+     "id": "img_01MB106SDM6V1122A16CA74DMZ",
+     "url": "/fotos/45_1500.webp",
+     "rank": 2
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MB106K3QGV16AWPJABBKVA8C",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "PP"
+      },
+      {
+       "value": "P"
+      },
+      {
+       "value": "M"
+      },
+      {
+       "value": "G"
+      },
+      {
+       "value": "GG"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MB106JECW6HE727JXBFC6VXN",
+     "name": "Blazers",
+     "handle": "blazers"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MB106KKX0K7G3YEQAFA9KYNS",
+     "title": "P",
+     "sku": "VC006-P",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QGV16AWPJABBKVA8C",
+       "value": "P"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/43_1500.webp"
+      },
+      {
+       "url": "/fotos/44_1500.webp"
+      },
+      {
+       "url": "/fotos/45_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1590,
+      "original_amount": 1590,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKX2D1DJ3KZZAF87R9M",
+     "title": "M",
+     "sku": "VC006-M",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QGV16AWPJABBKVA8C",
+       "value": "M"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/43_1500.webp"
+      },
+      {
+       "url": "/fotos/44_1500.webp"
+      },
+      {
+       "url": "/fotos/45_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1590,
+      "original_amount": 1590,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKXCC2CEV3BQH2527BY",
+     "title": "G",
+     "sku": "VC006-G",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 4,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QGV16AWPJABBKVA8C",
+       "value": "G"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/43_1500.webp"
+      },
+      {
+       "url": "/fotos/44_1500.webp"
+      },
+      {
+       "url": "/fotos/45_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1590,
+      "original_amount": 1590,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKYCHER9JNVE0M6WBZH",
+     "title": "GG",
+     "sku": "VC006-GG",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 2,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QGV16AWPJABBKVA8C",
+       "value": "GG"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/43_1500.webp"
+      },
+      {
+       "url": "/fotos/44_1500.webp"
+      },
+      {
+       "url": "/fotos/45_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1590,
+      "original_amount": 1590,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MB106KKX92EJ7K49DH0CN178",
+     "title": "PP",
+     "sku": "VC006-PP",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 3,
+     "options": [
+      {
+       "option_id": "opt_01MB106K3QGV16AWPJABBKVA8C",
+       "value": "PP"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/43_1500.webp"
+      },
+      {
+       "url": "/fotos/44_1500.webp"
+      },
+      {
+       "url": "/fotos/45_1500.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 1590,
+      "original_amount": 1590,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  }
+ ],
+ "product_categories": [
+  {
+   "id": "pcat_01MB106JC55G42ZGCYE03JDW95",
+   "name": "Casacos",
+   "handle": "casacos",
+   "description": "",
+   "rank": 0,
+   "parent_category_id": null
+  },
+  {
+   "id": "pcat_01MB106JECW6HE727JXBFC6VXN",
+   "name": "Blazers",
+   "handle": "blazers",
+   "description": "",
+   "rank": 1,
+   "parent_category_id": null
+  },
+  {
+   "id": "pcat_01MB106JFJ4CABFK5Q7JAFTA52",
+   "name": "Calças e saias",
+   "handle": "calcas-e-saias",
+   "description": "",
+   "rank": 2,
+   "parent_category_id": null
+  },
+  {
+   "id": "pcat_01MB106JGD9RP8WXNVXHTN30FQ",
+   "name": "Camisas",
+   "handle": "camisas",
+   "description": "",
+   "rank": 3,
+   "parent_category_id": null
+  },
+  {
+   "id": "pcat_01MB106JH9PPXKMXDR0JB0YRJZ",
+   "name": "Tricôs",
+   "handle": "tricos",
+   "description": "",
+   "rank": 4,
+   "parent_category_id": null
+  }
+ ],
+ "collections": [
+  {
+   "id": "pcol_01MB106JQ51S4JWSQD0TARB0JF",
+   "title": "Casaco de rua",
+   "handle": "look-alameda"
+  },
+  {
+   "id": "pcol_01MB106JP5HWXJ4Y7TQF6CVNRB",
+   "title": "Caramelo dos pés à cabeça",
+   "handle": "look-mercado"
+  },
+  {
+   "id": "pcol_01MB106JN8Q9K004KTRB18S6KA",
+   "title": "Camisa branca, calça larga",
+   "handle": "look-estudio"
+  },
+  {
+   "id": "pcol_01MB106JJQT1FXPMD98P1EVEAX",
+   "title": "Conjunto de galeria",
+   "handle": "look-galeria"
+  }
+ ],
+ "appearance": {
+  "theme": "vincelle",
+  "colors": {
+   "primary": "#161513",
+   "accent": "#8e442d",
+   "header_bg": "#f7f5f1",
+   "announcement_bg": "#161513"
+  },
+  "on_colors": {
+   "primary": "#ffffff",
+   "accent": "#ffffff",
+   "header_bg": "#111111",
+   "announcement_bg": "#ffffff"
+  },
+  "banners": {
+   "home-looks": [
+    {
+     "id": "look-galeria",
+     "alt": "Mulher de blazer e pantalona bronze numa galeria de arcos, com bolsa de mão",
+     "link": "/colecao/look-galeria",
+     "slot": "home-looks",
+     "focal": null,
+     "image": {
+      "url": "/fotos/46_1800.webp",
+      "width": 1800,
+      "height": 2400
+     },
+     "title": "Conjunto de galeria",
+     "active": true,
+     "ends_at": null,
+     "subtitle": "Blazer e pantalona no mesmo bronze. A camisa crua entra quando o blazer sai.",
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    },
+    {
+     "id": "look-estudio",
+     "alt": "Mulher sentada num banco alto, de camisa branca e calça cinza de pregas",
+     "link": "/colecao/look-estudio",
+     "slot": "home-looks",
+     "focal": null,
+     "image": {
+      "url": "/fotos/47_1800.webp",
+      "width": 1800,
+      "height": 2400
+     },
+     "title": "Camisa branca, calça larga",
+     "active": true,
+     "ends_at": null,
+     "subtitle": "O par mais simples da coleção. O tricô vai nos ombros quando esfria.",
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    },
+    {
+     "id": "look-mercado",
+     "alt": "Mulher de óculos escuros sentada ao sol, de blazer e calça caramelo",
+     "link": "/colecao/look-mercado",
+     "slot": "home-looks",
+     "focal": null,
+     "image": {
+      "url": "/fotos/48_1800.webp",
+      "width": 1800,
+      "height": 2400
+     },
+     "title": "Caramelo dos pés à cabeça",
+     "active": true,
+     "ends_at": null,
+     "subtitle": "Blazer e calça da mesma trama, com uma blusa clara para quebrar a cor.",
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    },
+    {
+     "id": "look-alameda",
+     "alt": "Mulher de casaco camelo aberto numa rua de prédios antigos",
+     "link": "/colecao/look-alameda",
+     "slot": "home-looks",
+     "focal": null,
+     "image": {
+      "url": "/fotos/49_1800.webp",
+      "width": 1800,
+      "height": 2400
+     },
+     "title": "Casaco de rua",
+     "active": true,
+     "ends_at": null,
+     "subtitle": "Um casaco comprido resolve o que estiver por baixo. Aqui, tricô e saia.",
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    }
+   ],
+   "home-shift": [
+    {
+     "id": "shift-1",
+     "alt": "Mulher de blazer claro e amplo numa sala branca",
+     "link": null,
+     "slot": "home-shift",
+     "focal": null,
+     "image": {
+      "url": "/fotos/50_1500.webp",
+      "width": 1500,
+      "height": 2000
+     },
+     "title": null,
+     "active": true,
+     "ends_at": null,
+     "subtitle": null,
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    },
+    {
+     "id": "shift-2",
+     "alt": "Mulher de blazer bronze diante de uma parede de cobre",
+     "link": null,
+     "slot": "home-shift",
+     "focal": null,
+     "image": {
+      "url": "/fotos/51_1500.webp",
+      "width": 1500,
+      "height": 2000
+     },
+     "title": null,
+     "active": true,
+     "ends_at": null,
+     "subtitle": null,
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    }
+   ],
+   "home-craft": [
+    {
+     "id": "craft-1",
+     "alt": "Mulher de trench com cinto, em detalhe da gola e da cintura",
+     "link": null,
+     "slot": "home-craft",
+     "focal": null,
+     "image": {
+      "url": "/fotos/52_1800.webp",
+      "width": 1800,
+      "height": 2400
+     },
+     "title": "Gola e cinto do mesmo tecido",
+     "active": true,
+     "ends_at": null,
+     "subtitle": null,
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    },
+    {
+     "id": "craft-2",
+     "alt": "Detalhe do bolso, do passante e do botão de um conjunto marrom",
+     "link": null,
+     "slot": "home-craft",
+     "focal": null,
+     "image": {
+      "url": "/fotos/53_1800.webp",
+      "width": 1800,
+      "height": 2400
+     },
+     "title": "Bolso embutido na costura",
+     "active": true,
+     "ends_at": null,
+     "subtitle": null,
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    }
+   ]
+  },
+  "texts": {
+   "announcement": "Loja de demonstração: marca e produtos fictícios.",
+   "home_season": "Outono e inverno",
+   "home_title": "A elegância é dela",
+   "home_lead": "Casacos, blazers e calças femininas de linha reta. Para chegar bem de manhã e continuar assim à noite.",
+   "collection_title": "A coleção",
+   "collection_text": "Dezesseis peças que se combinam entre si. Escolha por categoria ou pelo seu tamanho.",
+   "shift_before": "Luz do dia",
+   "shift_before_2": "Ela chega",
+   "shift_after": "Depois das seis",
+   "shift_after_2": "Ela fica",
+   "looks_kicker": "Lookbook",
+   "looks_title": "Quatro formas de vestir",
+   "looks_text": "Toque nos marcadores da foto para ver cada peça, ou leve as três no mesmo tamanho.",
+   "craft_kicker": "Ateliê",
+   "craft_title": "Tudo começa no vinco",
+   "home_intro": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "O vinco é a linha passada a ferro que faz a calça cair reta. É um detalhe pequeno, e é ele que segura a elegância da roupa inteira."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Vincelle junta vinco com elle, que é ela em francês. A marca parte do corpo da mulher: primeiro o ombro e a cintura, depois o comprimento, por último o resto."
+       }
+      ]
+     }
+    ]
+   },
+   "care": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Troca ou devolução em até 7 dias depois de receber."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Guarde casacos e blazers em cabide largo. Siga sempre a etiqueta de lavagem da peça."
+       }
+      ]
+     }
+    ]
+   },
+   "footer_about": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Alfaiataria para mulheres. Marca fictícia, criada para demonstração."
+       }
+      ]
+     }
+    ]
+   },
+   "contact_email": "",
+   "contact_whatsapp": "",
+   "contact_hours": "Segunda a sexta, das 9h às 18h",
+   "company_info": "Loja de demonstração, sem CNPJ. Nenhum pedido é enviado.",
+   "instagram": ""
+  },
+  "pages": [
+   {
+    "handle": "sobre",
+    "title": "História",
+    "body": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Vincelle é uma marca fictícia de alfaiataria feminina, criada para demonstrar esta loja."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "O nome junta duas palavras. Vinco é a dobra passada a ferro que dá o caimento da calça. Elle é ela, em francês. O V da marca é a lapela de um blazer aberto."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "A coleção tem dezesseis peças em cinco categorias, todas com modelagem feminina. Camelo, bronze, cinza e cru aparecem em quase todas, então o casaco de uma serve na calça da outra."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "As fotos são de bancos de imagem gratuitos e as peças não estão à venda."
+        }
+       ]
+      }
+     ]
+    },
+    "legal": false,
+    "is_template": false
+   },
+   {
+    "handle": "medidas",
+    "title": "Qual é o meu tamanho",
+    "body": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Meça por cima de uma roupa fina, com a fita justa, sem apertar. As medidas são do corpo, em centímetros."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "PP: busto 80 a 84, cintura 62 a 66, quadril 88 a 92."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "P: busto 85 a 89, cintura 67 a 71, quadril 93 a 97."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "M: busto 90 a 95, cintura 72 a 77, quadril 98 a 103."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "G: busto 96 a 101, cintura 78 a 83, quadril 104 a 109."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "GG: busto 102 a 108, cintura 84 a 90, quadril 110 a 116."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Ficou entre dois tamanhos? Em casacos e blazers, escolha o maior."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Tabela de demonstração."
+        }
+       ]
+      }
+     ]
+    },
+    "legal": false,
+    "is_template": false
+   },
+   {
+    "handle": "contato",
+    "title": "Fale conosco",
+    "body": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Estamos à disposição para ajudar. Use os canais abaixo."
+        }
+       ]
+      }
+     ]
+    },
+    "legal": false,
+    "is_template": false
+   },
+   {
+    "handle": "politica-de-privacidade",
+    "title": "Política de privacidade",
+    "body": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "[MODELO — revise este texto com o seu jurídico antes de abrir a loja. Ele não é um texto final.]"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Esta política explica quais dados pessoais coletamos, para quê, por quanto tempo os guardamos e como você pode exercer seus direitos previstos na Lei Geral de Proteção de Dados (Lei 13.709/2018)."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Dados coletados: nome, e-mail, telefone, CPF e endereço, para processar pedidos, entregar produtos, emitir nota fiscal e prestar atendimento."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Para falar sobre seus dados, entre em contato pelos canais da página de contato."
+        }
+       ]
+      }
+     ]
+    },
+    "legal": true,
+    "is_template": true
+   },
+   {
+    "handle": "trocas-e-devolucoes",
+    "title": "Trocas e devoluções",
+    "body": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "[MODELO — revise este texto com o seu jurídico antes de abrir a loja. Ele não é um texto final.]"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Compras feitas pela internet podem ser canceladas em até 7 dias corridos a partir do recebimento (art. 49 do Código de Defesa do Consumidor), com devolução integral do valor pago."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Para solicitar troca ou devolução, entre em contato informando o número do pedido."
+        }
+       ]
+      }
+     ]
+    },
+    "legal": true,
+    "is_template": true
+   },
+   {
+    "handle": "termos-de-uso",
+    "title": "Termos de uso",
+    "body": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "[MODELO — revise este texto com o seu jurídico antes de abrir a loja. Ele não é um texto final.]"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Ao usar este site você concorda com estes termos. Preços e disponibilidade podem mudar sem aviso; o valor válido é o exibido no momento da finalização do pedido."
+        }
+       ]
+      }
+     ]
+    },
+    "legal": true,
+    "is_template": true
+   }
+  ],
+  "version": 2,
+  "published_at": "2026-12-29T14:24:33.248Z",
+  "store_name": "Vincelle",
+  "preview": false
+ }
+}
