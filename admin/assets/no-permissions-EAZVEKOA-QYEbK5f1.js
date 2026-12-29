@@ -1,0 +1,1 @@
+export{t as Component}from"./chunk-FUQLCYVG-63cuZWBK.js";import"./index-ig7uqHkA.js";
