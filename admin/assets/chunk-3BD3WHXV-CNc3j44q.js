@@ -1,0 +1,1 @@
+import{Tc as e}from"./index-C6auDOrm.js";e(`sales_channel_status`,(e,t,n)=>({color:e?`grey`:`green`,label:n(e?`general.disabled`:`general.enabled`)}));
