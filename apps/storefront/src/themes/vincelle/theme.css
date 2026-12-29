@@ -205,11 +205,19 @@
   /* Terceira dobra: looks */
   .ed-looks { --sf-bg: var(--noite); --sf-fg: #f7f5f1; --sf-muted: #b7afa4; padding: 64px 16px 112px; background: var(--noite); color: #f7f5f1; }
   .ed-looks :focus-visible { outline-color: #d9a48c; }
-  .ed-looks .ed-head { margin-bottom: 56px; border-color: rgb(247 245 241 / .12); }
+  .ed-looks .ed-head { margin-bottom: 24px; border-color: rgb(247 245 241 / .12); }
   .ed-looks .ed-head h2 { font-size: clamp(40px, 5.2vw, 60px); }
-  /* No celular e no tablet os looks passam de lado; no computador cada um tem um desenho */
-  .ed-looks-list { display: flex; gap: 16px; margin-inline: -16px; padding-inline: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 16px; scrollbar-width: none; }
-  .ed-look { display: flex; flex: none; flex-direction: column; gap: 24px; width: min(86%, 430px); scroll-snap-align: start; }
+  /* No celular e no tablet, um look inteiro por vez: o espaço entre eles é maior que a margem, então nenhum aparece cortado. No computador cada um tem um desenho */
+  .ed-looks-nav { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
+  .ed-looks-nav p { font-size: 14px; font-variant-numeric: tabular-nums; }
+  .ed-looks-nav span { display: flex; flex: 1; gap: 4px; margin-inline: 8px; }
+  .ed-looks-nav i { flex: 1; max-width: 32px; height: 2px; background: rgb(247 245 241 / .22); transition: background-color .3s; }
+  .ed-looks-nav i[data-on="true"] { background: #d9a48c; }
+  .ed-looks-nav button { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid rgb(247 245 241 / .28); border-radius: 8px; transition: opacity .2s, background-color .2s; }
+  .ed-looks-nav button:active:not(:disabled) { background: var(--argila); }
+  .ed-looks-nav button:disabled { opacity: .35; }
+  .ed-looks-list { display: flex; gap: 48px; margin-inline: -16px; padding-inline: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 16px; scrollbar-width: none; }
+  .ed-look { display: flex; flex: none; flex-direction: column; gap: 24px; width: 100%; scroll-snap-align: start; scroll-snap-stop: always; }
   .ed-look-copy { display: flex; flex: 1; flex-direction: column; }
   .ed-look-buy { margin-top: auto !important; }
   .ed-look-copy ul { margin-bottom: 24px; }
@@ -456,7 +464,7 @@
     .ed-card-copy .ed-price { text-align: right; }
     .ed-price s { display: block; margin: 0; }
     .ed-color, .ed-card-copy .bt-error { grid-column: 1 / -1; }
-    .ed-looks-list { margin-inline: -24px; padding-inline: 24px; scroll-padding-inline: 24px; }
+    .ed-looks-list { gap: 64px; margin-inline: -24px; padding-inline: 24px; scroll-padding-inline: 24px; }
     .ed-look-buy { padding: 20px; }
   }
 }
@@ -464,6 +472,8 @@
   [data-theme="vincelle"] {
     .ed-head { flex-direction: row; align-items: end; justify-content: space-between; }
     .ed-head > div:last-child { max-width: 30rem; text-align: right; }
+    .ed-look { display: grid; grid-template-columns: 1fr 1fr; }
+    .ed-look-main { height: 100%; aspect-ratio: auto; }
     .ed-tags .ed-tag-ref { display: block; }
     .bt-gallery-main { border-radius: 16px; }
     .bt-gallery-at { display: none; }
@@ -502,6 +512,9 @@
     .ed-collection { padding-top: 80px; }
     .ed-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .ed-looks { padding-block: 96px 144px; }
+    .ed-looks .ed-head { margin-bottom: 56px; }
+    .ed-looks-nav { display: none; }
+    .ed-look-main { height: auto; aspect-ratio: 3 / 4; }
     .ed-looks-list { display: grid; gap: 136px; margin: 0; padding: 0; overflow: visible; }
     .ed-look { display: grid; width: auto; grid-template: "a b c" 1fr "a d c" 1fr / 4fr 2fr 5fr; gap: 16px; }
     .ed-look-photos { display: contents; }

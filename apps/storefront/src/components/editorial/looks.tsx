@@ -2,7 +2,7 @@
 
 import Image from "next/image"
 import Link from "next/link"
-import { Suspense, useState, useTransition } from "react"
+import { Suspense, useRef, useState, useTransition } from "react"
 import type { Piece } from "@/lib/editorial"
 import { formatMoney } from "@/lib/format"
 import { addToCart } from "@/lib/medusa/cart"
@@ -12,6 +12,7 @@ import { openBag } from "../boutique/bag-events"
 
 export type Look = { id: string; title: string; text: string; photo: string; alt: string; pieces: Piece[] }
 const Plus = () => <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1.500v11M1.500 7h11" stroke="currentColor" strokeWidth="1.500" strokeLinecap="round" /></svg>
+const Arrow = ({ back }: { back?: boolean }) => <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d={back ? "M11 3.500 5.500 9l5.500 5.500" : "M7 3.500 12.500 9 7 14.500"} fill="none" stroke="currentColor" strokeWidth="1.500" strokeLinecap="round" strokeLinejoin="round" /></svg>
 
 function LookRow({ look, n }: { look: Look; n: number }) {
   const labels = [...new Set(look.pieces.flatMap((p) => p.sizes.map((s) => s.label)))]
@@ -97,6 +98,18 @@ function LookRow({ look, n }: { look: Look; n: number }) {
 }
 
 export function Looks({ looks, kicker, title, text }: { looks: Look[]; kicker: string; title: string; text: string }) {
+  const list = useRef<HTMLDivElement>(null)
+  const [at, setAt] = useState(0)
+  // Largura de um look mais o espaço até o próximo
+  const step = (el: HTMLElement) => (el.children.length > 1 ? (el.children[1] as HTMLElement).offsetLeft - (el.children[0] as HTMLElement).offsetLeft : 0)
+  const go = (i: number) => {
+    const el = list.current
+    if (el) el.scrollTo({ left: i * step(el), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" })
+  }
+  const follow = (el: HTMLElement) => {
+    const s = step(el)
+    if (s > 0) setAt(Math.min(looks.length - 1, Math.max(0, Math.round(el.scrollLeft / s))))
+  }
   if (!looks.length) return null
   return (
     <section id="looks" className="ed-looks" aria-labelledby="looks-titulo">
@@ -105,7 +118,15 @@ export function Looks({ looks, kicker, title, text }: { looks: Look[]; kicker: s
           <div><p>{kicker}</p><h2 id="looks-titulo" className="sf-display"><Words text={title} /></h2></div>
           <div><p>{text}</p></div>
         </div>
-        <div className="ed-looks-list">{looks.map((l, i) => <Suspense key={l.id}><LookRow look={l} n={i + 1} /></Suspense>)}</div>
+        {looks.length > 1 && (
+          <div className="ed-looks-nav" role="group" aria-label="Trocar de look">
+            <p aria-live="polite">Look {at + 1} de {looks.length}</p>
+            <span aria-hidden="true">{looks.map((l, i) => <i key={l.id} data-on={i === at} />)}</span>
+            <button type="button" aria-label="Look anterior" disabled={at === 0} onClick={() => go(at - 1)}><Arrow back /></button>
+            <button type="button" aria-label="Próximo look" disabled={at === looks.length - 1} onClick={() => go(at + 1)}><Arrow /></button>
+          </div>
+        )}
+        <div ref={list} className="ed-looks-list" onScroll={(e) => follow(e.currentTarget)}>{looks.map((l, i) => <Suspense key={l.id}><LookRow look={l} n={i + 1} /></Suspense>)}</div>
       </div>
     </section>
   )
