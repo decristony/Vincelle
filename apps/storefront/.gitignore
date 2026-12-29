@@ -1,0 +1,12 @@
+.next/
+.env.local
+.env*.local
+next-env.d.ts
+playwright-report/
+test-results/
+*.tsbuildinfo
+test-results/
+playwright-report/
+
+# Pastas de build por marca (NEXT_DIST_DIR)
+.next-*/

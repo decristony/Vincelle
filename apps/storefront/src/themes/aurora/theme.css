@@ -1,0 +1,26 @@
+/* Tema Aurora (agência). Cores principais vêm do painel (--sf-primary etc.); aqui o resto do design. */
+[data-theme="aurora"] {
+  --sf-bg: #ffffff;
+  --sf-fg: #14161a;
+  --sf-muted: #5b6270;
+  --sf-line: #e3e5ea;
+  --sf-surface: #f4f5f7;
+  --sf-radius-card: 0px;
+  --sf-radius-btn: 0px;
+  --sf-radius-field: 2px;
+  --sf-font-display: var(--font-archivo), system-ui, sans-serif;
+  --sf-font-body: var(--font-archivo), system-ui, sans-serif;
+  --sf-container: 1440px;
+}
+[data-theme="aurora"] body { font-variation-settings: "wdth" 100; letter-spacing: 0.005em; }
+/* O elemento marcante: títulos largos e pesados */
+[data-theme="aurora"] .sf-display {
+  font-variation-settings: "wdth" 125;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 0.95;
+}
+[data-theme="aurora"] .sf-heading { font-variation-settings: "wdth" 112; font-weight: 700; letter-spacing: -0.01em; }
+[data-theme="aurora"] .sf-btn { font-variation-settings: "wdth" 112; font-weight: 700; }
+[data-theme="aurora"] .sf-card-title { font-weight: 500; }
+[data-theme="aurora"] .sf-card-media { background: var(--sf-surface); }

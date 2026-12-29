@@ -1,0 +1,101 @@
+/* Tema Geada (agência). Cores principais vêm do painel; aqui o resto do design. */
+[data-theme="geada"] {
+  --sf-bg: #dbe3fd;
+  --sf-fg: #131a30;
+  --sf-muted: #485479;
+  --sf-line: rgb(72 84 121 / 0.2);
+  --sf-surface: rgb(255 255 255 / 0.62);
+  --sf-radius-card: 22px;
+  --sf-radius-btn: 999px;
+  --sf-radius-field: 16px;
+  --sf-font-display: var(--font-cabin), system-ui, sans-serif;
+  --sf-font-body: var(--font-cabin), system-ui, sans-serif;
+  --sf-container: 1240px;
+  --app-header: 64px;
+  --app-announce: 0px;
+}
+[data-theme="geada"]:has(.sf-announce) { --app-announce: 32px; }
+[data-theme="geada"] body {
+  line-height: 1.5;
+  background: linear-gradient(180deg, #d3dcfc 0%, #e4e6fd 45%, #ecdff6 100%);
+}
+[data-theme="geada"] .sf-announce { height: 32px; padding-block: 0; display: grid; place-items: center; font-size: 12px; white-space: nowrap; overflow: hidden; }
+[data-theme="geada"] .sf-display { font-weight: 600; letter-spacing: -0.02em; line-height: 1; }
+[data-theme="geada"] .sf-heading { font-weight: 600; letter-spacing: -0.01em; }
+[data-theme="geada"] .sf-btn { font-weight: 600; min-height: 50px; padding-inline: 1.75rem; }
+[data-theme="geada"] .sf-field { min-height: 48px; border-color: rgb(72 84 121 / 0.45); background: rgb(255 255 255 / 0.75); }
+[data-theme="geada"] .sf-card-media { background: linear-gradient(180deg, #f3f5ff, #d6defb); }
+[data-theme="geada"] .sf-card-title { color: var(--sf-muted); font-size: 0.95rem; }
+[data-theme="geada"] footer { background: rgb(255 255 255 / 0.35); }
+
+.app-glass { background: rgb(255 255 255 / 0.55); backdrop-filter: blur(18px) saturate(1.4); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.7), 0 10px 30px rgb(52 66 130 / 0.16); }
+.app-icon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 999px; transition: background-color .2s, color .2s; }
+.app-icon:hover { background: rgb(255 255 255 / 0.6); }
+
+/* Topo: no celular rola com a página (a barra inferior fica sempre à mão); no computador flutua */
+.app-header { position: relative; z-index: 40; height: var(--app-header); margin-bottom: calc(var(--app-header) * -1); }
+.app-header + main { padding-top: var(--app-header); }
+.app-header + main:has(.app-hero) { padding-top: 0; }
+.app-bar { display: flex; width: 100%; align-items: center; justify-content: space-between; }
+@media (min-width: 768px) {
+  [data-theme="geada"] { --app-header: 88px; }
+  .app-header { position: sticky; top: 0; }
+  .app-bar { height: 60px; padding: 0 6px 0 24px; border-radius: 999px; background: color-mix(in srgb, var(--sf-header_bg, #fff) 35%, rgb(255 255 255 / 0.6)); backdrop-filter: blur(18px) saturate(1.4); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.7), 0 10px 30px rgb(52 66 130 / 0.16); }
+}
+.app-only-mobile { display: grid; }
+.app-only-desktop { display: none; }
+@media (min-width: 768px) { .app-only-mobile { display: none; } .app-only-desktop { display: grid; } }
+
+/* Barra inferior */
+.app-dock { position: fixed; z-index: 45; left: 50%; bottom: max(14px, env(safe-area-inset-bottom)); transform: translateX(-50%); display: flex; gap: 14px; padding: 7px; border-radius: 999px; }
+.app-dock .app-icon { position: relative; background: rgb(255 255 255 / 0.4); }
+.app-dock .app-icon[aria-current="page"] { background: #fff; color: #000; }
+@media (min-width: 768px) { .app-dock { display: none; } }
+@media (max-width: 767px) { [data-theme="geada"] footer { padding-bottom: 96px; } }
+
+/* Vitrine da página inicial */
+.app-hero { position: relative; isolation: isolate; overflow: hidden; height: calc(100svh - var(--app-announce)); min-height: 560px; max-height: 1000px; }
+.app-tone { position: absolute; inset: 0; z-index: -3; opacity: 0; transition: opacity .7s; }
+.app-tone[data-on="true"] { opacity: 1; }
+.app-tone[data-tone="0"] { background: radial-gradient(60% 55% at 72% 42%, #f6bfe6 0%, transparent 70%), linear-gradient(170deg, #c5d2fd, #d9dcff 55%, #b9c8fb); }
+.app-tone[data-tone="1"] { background: radial-gradient(60% 55% at 30% 40%, #e3d3ff 0%, transparent 70%), linear-gradient(170deg, #a9d3f7, #cddffd 55%, #b6b9f6); }
+.app-tone[data-tone="2"] { background: radial-gradient(60% 55% at 70% 40%, #ffd3d3 0%, transparent 70%), linear-gradient(170deg, #d7dcfd, #ece6fb 55%, #f1c4cf); }
+.app-tone[data-tone="3"] { background: radial-gradient(60% 55% at 30% 45%, #fdebc4 0%, transparent 70%), linear-gradient(170deg, #c9d8f8, #e0e8fb 55%, #b7c6ea); }
+.app-word { position: absolute; z-index: -2; left: 50%; bottom: -0.16em; transform: translateX(-50%); font: 700 min(38vw, 62vh)/1 var(--sf-font-display); letter-spacing: -0.045em; color: #fff; opacity: .55; white-space: nowrap; pointer-events: none; user-select: none; }
+.app-slide { position: absolute; inset: 0; opacity: 0; visibility: hidden; transition: opacity .5s, visibility 0s .5s; }
+.app-slide[data-on="true"] { opacity: 1; visibility: visible; transition: opacity .5s; }
+.app-figure { position: absolute; z-index: -1; left: 50%; bottom: 0; width: min(165vw, 80svh); aspect-ratio: 1; transform: translateX(-50%) translateY(18px) scale(.97); transition: transform .8s cubic-bezier(.2, .8, .2, 1); }
+.app-slide[data-on="true"] .app-figure { transform: translateX(-50%); }
+.app-figure img { object-fit: contain; object-position: bottom; }
+.app-thumb { position: relative; width: 44px; height: 58px; border-radius: 999px; overflow: hidden; flex: none; box-shadow: 0 0 0 2px rgb(255 255 255 / 0.75); transition: transform .3s, box-shadow .3s; }
+.app-thumb[aria-pressed="true"] { transform: scale(1.2); box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--sf-accent); }
+@media (max-width: 767px) { .app-hero::after { content: ""; position: absolute; z-index: 0; inset: auto 0 0; height: 240px; background: linear-gradient(transparent, rgb(201 213 251 / 0.92)); pointer-events: none; } }
+@media (min-width: 768px) { .app-figure { width: min(62vw, 88svh); } }
+/* Tablet em pé: mesma composição do celular */
+@media (min-width: 768px) and (orientation: portrait) {
+  .app-figure { width: min(118vw, 78svh); }
+  .app-copy { align-items: center; justify-content: flex-start; text-align: center; padding-top: 124px; padding-bottom: 120px; }
+  .app-copy .sf-display { font-size: 68px; max-width: 11ch; }
+  .app-copy p { display: none; }
+  .app-copy .sf-btn { margin-top: auto; }
+}
+
+[data-theme="geada"] #home-new { text-transform: uppercase; font-size: 1.25rem; }
+@media (min-width: 768px) { [data-theme="geada"] #home-new { font-size: 1.5rem; } }
+
+/* Cartões "explorar" */
+.app-rail { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: -1rem; padding-inline: 1rem; scroll-padding-inline: 1rem; }
+.app-rail::-webkit-scrollbar { display: none; }
+.app-rail > li { flex: 0 0 100%; scroll-snap-align: start; }
+@media (min-width: 768px) { .app-rail { margin-inline: 0; padding-inline: 0; scroll-padding-inline: 0; } .app-rail > li { flex-basis: calc(50% - 7px); } }
+@media (min-width: 1200px) { .app-rail { display: grid; grid-template-columns: repeat(4, 1fr); } }
+
+/* Página de produto: foto de ponta a ponta e barra de compra fixa no celular */
+@media (max-width: 767px) {
+  [data-theme="geada"] .sf-crumbs { display: none; }
+  [data-theme="geada"] .sf-pdp { padding-top: 0; margin-top: calc(var(--app-header) * -1); }
+  [data-theme="geada"] .sf-gallery-main { margin-inline: -1rem; border-radius: 0 0 32px 32px; }
+  [data-theme="geada"] .sf-buybar { position: fixed; z-index: 45; inset: auto 12px max(12px, env(safe-area-inset-bottom)); flex-wrap: nowrap; padding: 8px; border-radius: 999px; background: rgb(255 255 255 / 0.72); backdrop-filter: blur(18px); box-shadow: 0 10px 30px rgb(52 66 130 / 0.25); }
+  [data-theme="geada"] .sf-buybar .sf-field { width: 64px; border-radius: 999px; }
+  [data-theme="geada"] .sf-buybar .sf-btn { padding-inline: 1rem; }
+}

@@ -1,0 +1,20 @@
+{
+  "$comment": "Marca no painel. Lido no build e no desenvolvimento por apps/backend/admin-brand.ts.",
+  "name": "Vincelle",
+  "logo": "logo.svg",
+  "symbol": "simbolo.svg",
+  "font": {
+    "family": "Golos Text",
+    "file": "GolosText.woff2"
+  },
+  "language": "ptBR",
+  "colors": {
+    "primary": "#161513",
+    "primary_dark": "#3a3733",
+    "background": "#f7f5f1",
+    "hover": "#efece5",
+    "highlight": "#e6dfd5",
+    "text": "#161513",
+    "muted": "#5e5a53"
+  }
+}

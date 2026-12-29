@@ -1,0 +1,20 @@
+/* Tema Terra (agência). Cores principais vêm do painel; aqui o resto do design. */
+[data-theme="terra"] {
+  --sf-bg: #eef0e8;
+  --sf-fg: #1f2a24;
+  --sf-muted: #56625a;
+  --sf-line: #d3d8cb;
+  --sf-surface: #f7f8f3;
+  --sf-radius-card: 22px;
+  --sf-radius-btn: 999px;
+  --sf-radius-field: 12px;
+  --sf-font-display: var(--font-bricolage), system-ui, sans-serif;
+  --sf-font-body: var(--font-figtree), system-ui, sans-serif;
+  --sf-container: 1240px;
+}
+[data-theme="terra"] body { line-height: 1.6; }
+[data-theme="terra"] .sf-display { font-weight: 700; letter-spacing: -0.025em; line-height: 1.02; font-variation-settings: "opsz" 96; }
+[data-theme="terra"] .sf-heading { font-weight: 650; letter-spacing: -0.015em; }
+[data-theme="terra"] .sf-btn { font-weight: 600; }
+[data-theme="terra"] .sf-card { background: var(--sf-surface); padding: 10px 10px 14px; }
+[data-theme="terra"] .sf-card-media { border-radius: calc(var(--sf-radius-card) - 8px); background: #e2e6da; }

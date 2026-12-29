@@ -1,0 +1,171 @@
+{
+  "$comment": "Escrito pela agência. Define o que o dono da loja pode alterar em Aparência da loja (painel). Depois de editar: npm run theme:sync -w apps/backend",
+  "theme": "geada",
+  "name": "Geada — DEMONSTRAÇÃO",
+  "colors": [
+    {
+      "key": "primary",
+      "label": "Cor principal",
+      "help": "Botões e destaques.",
+      "default": "#10141f",
+      "against": "#dbe3fd",
+      "min_contrast": 4.5
+    },
+    {
+      "key": "accent",
+      "label": "Cor de destaque",
+      "help": "Contador da sacola, favoritos e etiquetas de promoção.",
+      "default": "#d6245f",
+      "against": "#dbe3fd",
+      "min_contrast": 3
+    },
+    {
+      "key": "header_bg",
+      "label": "Tom da barra do topo",
+      "help": "No celular, também a cor da barra do navegador.",
+      "default": "#d3dcfc"
+    },
+    {
+      "key": "announcement_bg",
+      "label": "Fundo do aviso no topo",
+      "default": "#10141f"
+    }
+  ],
+  "banners": [
+    {
+      "slot": "home-hero",
+      "label": "Vitrine da página inicial",
+      "help": "Um produto por tela, com o fundo da foto já recortado (PNG ou WebP transparente). No link, use o endereço do produto: o preço aparece sozinho.",
+      "width": 1600,
+      "height": 1600,
+      "max": 5,
+      "fields": [
+        "title",
+        "subtitle",
+        "button"
+      ]
+    },
+    {
+      "slot": "home-cards",
+      "label": "Cartões \"Explorar coleções\"",
+      "help": "Fotos que levam às categorias. O título aparece depois da palavra Explore.",
+      "width": 1600,
+      "height": 1200,
+      "max": 8,
+      "fields": [
+        "title"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "key": "announcement",
+      "label": "Aviso no topo do site",
+      "help": "Uma frase curta, ex.: Frete grátis acima de R$ 199. Deixe vazio para esconder.",
+      "group": "Topo",
+      "type": "line",
+      "max": 120,
+      "default": ""
+    },
+    {
+      "key": "home_title",
+      "label": "Título da página inicial",
+      "group": "Página inicial",
+      "type": "line",
+      "max": 80,
+      "default": "Populares"
+    },
+    {
+      "key": "home_intro",
+      "label": "Texto de apresentação",
+      "group": "Página inicial",
+      "type": "rich",
+      "max": 2000,
+      "default": "Geada veste quem gosta do frio. São poucas peças, escolhidas para a neve, para a serra e para a cidade nos dias em que o vento aperta."
+    },
+    {
+      "key": "footer_about",
+      "label": "Sobre a loja (rodapé)",
+      "group": "Rodapé",
+      "type": "rich",
+      "max": 600,
+      "default": "Roupas e acessórios para o frio. Marca fictícia, criada para demonstração."
+    },
+    {
+      "key": "contact_email",
+      "label": "E-mail de atendimento",
+      "group": "Contato",
+      "type": "line",
+      "max": 120,
+      "default": ""
+    },
+    {
+      "key": "contact_whatsapp",
+      "label": "WhatsApp (com DDD)",
+      "group": "Contato",
+      "type": "line",
+      "max": 30,
+      "default": ""
+    },
+    {
+      "key": "contact_hours",
+      "label": "Horário de atendimento",
+      "group": "Contato",
+      "type": "line",
+      "max": 120,
+      "default": "Segunda a sexta, das 9h às 18h"
+    },
+    {
+      "key": "company_info",
+      "label": "Razão social e CNPJ",
+      "help": "Obrigatório pelo Código de Defesa do Consumidor (Decreto 7.962/2013).",
+      "group": "Rodapé",
+      "type": "line",
+      "max": 200,
+      "default": ""
+    },
+    {
+      "key": "instagram",
+      "label": "Instagram (endereço completo)",
+      "group": "Redes sociais",
+      "type": "line",
+      "max": 200,
+      "default": ""
+    }
+  ],
+  "pages": [
+    {
+      "handle": "sobre",
+      "label": "Sobre nós",
+      "title": "Sobre nós",
+      "default": "Conte aqui a história da sua loja."
+    },
+    {
+      "handle": "contato",
+      "label": "Contato",
+      "title": "Fale conosco",
+      "default": "Estamos à disposição para ajudar. Use os canais abaixo."
+    },
+    {
+      "handle": "politica-de-privacidade",
+      "label": "Política de privacidade",
+      "title": "Política de privacidade",
+      "legal": true,
+      "default": "[MODELO — revise este texto com o seu jurídico antes de abrir a loja. Ele não é um texto final.]\n\nEsta política explica quais dados pessoais coletamos, para quê, por quanto tempo os guardamos e como você pode exercer seus direitos previstos na Lei Geral de Proteção de Dados (Lei 13.709/2018).\n\nDados coletados: nome, e-mail, telefone, CPF e endereço, para processar pedidos, entregar produtos, emitir nota fiscal e prestar atendimento.\n\nPara falar sobre seus dados, entre em contato pelos canais da página de contato."
+    },
+    {
+      "handle": "trocas-e-devolucoes",
+      "label": "Trocas e devoluções",
+      "title": "Trocas e devoluções",
+      "legal": true,
+      "default": "[MODELO — revise este texto com o seu jurídico antes de abrir a loja. Ele não é um texto final.]\n\nCompras feitas pela internet podem ser canceladas em até 7 dias corridos a partir do recebimento (art. 49 do Código de Defesa do Consumidor), com devolução integral do valor pago.\n\nPara solicitar troca ou devolução, entre em contato informando o número do pedido."
+    },
+    {
+      "handle": "termos-de-uso",
+      "label": "Termos de uso",
+      "title": "Termos de uso",
+      "legal": true,
+      "default": "[MODELO — revise este texto com o seu jurídico antes de abrir a loja. Ele não é um texto final.]\n\nAo usar este site você concorda com estes termos. Preços e disponibilidade podem mudar sem aviso; o valor válido é o exibido no momento da finalização do pedido."
+    }
+  ]
+}

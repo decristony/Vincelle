@@ -1,0 +1,298 @@
+{
+  "$comment": "Escrito pela agência. Define o que o dono da loja pode alterar em Aparência da loja (painel). Depois de editar: npm run theme:sync -w apps/backend",
+  "theme": "vincelle",
+  "name": "Vincelle (demonstração)",
+  "colors": [
+    {
+      "key": "primary",
+      "label": "Cor principal",
+      "help": "Botões, selo Novo e ícone. Precisa ser escura o bastante para o texto claro.",
+      "default": "#161513",
+      "against": "#f7f5f1",
+      "min_contrast": 4.5
+    },
+    {
+      "key": "accent",
+      "label": "Cor de destaque",
+      "help": "O que está escolhido ou em oferta. Também aparece em texto, por isso o contraste é exigido.",
+      "default": "#8e442d",
+      "against": "#f7f5f1",
+      "min_contrast": 4.5
+    },
+    {
+      "key": "header_bg",
+      "label": "Cor da barra do navegador",
+      "help": "No celular, a cor em volta do endereço.",
+      "default": "#f7f5f1"
+    },
+    {
+      "key": "announcement_bg",
+      "label": "Fundo do aviso no topo",
+      "default": "#161513"
+    }
+  ],
+  "banners": [
+    {
+      "slot": "home-looks",
+      "label": "Looks completos",
+      "help": "Uma foto por look, em pé. No link, use /colecao/ e o endereço da coleção com as peças do look.",
+      "width": 1800,
+      "height": 2400,
+      "max": 4,
+      "fields": [
+        "title",
+        "subtitle"
+      ]
+    },
+    {
+      "slot": "home-shift",
+      "label": "Passagem do dia para a noite",
+      "help": "Duas fotos em pé: a primeira clara, a segunda escura. Uma vira a outra na rolagem.",
+      "width": 1500,
+      "height": 2000,
+      "max": 2,
+      "fields": []
+    },
+    {
+      "slot": "home-craft",
+      "label": "Fotos do ateliê",
+      "help": "Duas fotos de tecido ou acabamento. O título vira legenda.",
+      "width": 1500,
+      "height": 2000,
+      "max": 2,
+      "fields": [
+        "title"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "key": "announcement",
+      "label": "Aviso no topo do site",
+      "help": "Uma frase curta, ex.: Frete grátis acima de R$ 199. Deixe vazio para esconder.",
+      "group": "Topo",
+      "type": "line",
+      "max": 120,
+      "default": "Loja de demonstração: marca e produtos fictícios."
+    },
+    {
+      "key": "home_season",
+      "label": "Estação",
+      "group": "Página inicial",
+      "type": "line",
+      "max": 40,
+      "default": "Outono e inverno"
+    },
+    {
+      "key": "home_title",
+      "label": "Título da capa",
+      "group": "Página inicial",
+      "type": "line",
+      "max": 60,
+      "default": "A elegância é dela"
+    },
+    {
+      "key": "home_lead",
+      "label": "Texto da capa",
+      "group": "Página inicial",
+      "type": "line",
+      "max": 160,
+      "default": "Casacos, blazers e calças femininas de linha reta. Para chegar bem de manhã e continuar assim à noite."
+    },
+    {
+      "key": "collection_title",
+      "label": "Título da coleção",
+      "group": "Página inicial",
+      "type": "line",
+      "max": 40,
+      "default": "A coleção"
+    },
+    {
+      "key": "collection_text",
+      "label": "Texto da coleção",
+      "group": "Página inicial",
+      "type": "line",
+      "max": 200,
+      "default": "Dezesseis peças que se combinam entre si. Escolha por categoria ou pelo seu tamanho."
+    },
+    {
+      "key": "shift_before",
+      "label": "Passagem clara, linha 1",
+      "group": "Página inicial",
+      "type": "line",
+      "max": 40,
+      "default": "Luz do dia"
+    },
+    {
+      "key": "shift_before_2",
+      "label": "Passagem clara, linha 2",
+      "group": "Página inicial",
+      "type": "line",
+      "max": 40,
+      "default": "Ela chega"
+    },
+    {
+      "key": "shift_after",
+      "label": "Passagem escura, linha 1",
+      "group": "Página inicial",
+      "type": "line",
+      "max": 40,
+      "default": "Depois das seis"
+    },
+    {
+      "key": "shift_after_2",
+      "label": "Passagem escura, linha 2",
+      "group": "Página inicial",
+      "type": "line",
+      "max": 40,
+      "default": "Ela fica"
+    },
+    {
+      "key": "looks_kicker",
+      "label": "Looks: linha de cima",
+      "group": "Página inicial",
+      "type": "line",
+      "max": 40,
+      "default": "Lookbook"
+    },
+    {
+      "key": "looks_title",
+      "label": "Looks: título",
+      "group": "Página inicial",
+      "type": "line",
+      "max": 60,
+      "default": "Quatro formas de vestir"
+    },
+    {
+      "key": "looks_text",
+      "label": "Looks: texto",
+      "group": "Página inicial",
+      "type": "line",
+      "max": 200,
+      "default": "Toque nos marcadores da foto para ver cada peça, ou leve as três no mesmo tamanho."
+    },
+    {
+      "key": "craft_kicker",
+      "label": "Ateliê: linha de cima",
+      "group": "Página inicial",
+      "type": "line",
+      "max": 40,
+      "default": "Ateliê"
+    },
+    {
+      "key": "craft_title",
+      "label": "Ateliê: título",
+      "group": "Página inicial",
+      "type": "line",
+      "max": 60,
+      "default": "Tudo começa no vinco"
+    },
+    {
+      "key": "home_intro",
+      "label": "Ateliê: texto",
+      "group": "Página inicial",
+      "type": "rich",
+      "max": 2000,
+      "default": "O vinco é a linha passada a ferro que faz a calça cair reta. É um detalhe pequeno, e é ele que segura a elegância da roupa inteira.\n\nVincelle junta vinco com elle, que é ela em francês. A marca parte do corpo da mulher: primeiro o ombro e a cintura, depois o comprimento, por último o resto."
+    },
+    {
+      "key": "care",
+      "label": "Entrega, troca e garantia (página do produto)",
+      "help": "Uma informação por linha em branco.",
+      "group": "Produto",
+      "type": "rich",
+      "max": 1200,
+      "default": "Troca ou devolução em até 7 dias depois de receber.\n\nGuarde casacos e blazers em cabide largo. Siga sempre a etiqueta de lavagem da peça."
+    },
+    {
+      "key": "footer_about",
+      "label": "Sobre a loja (rodapé)",
+      "group": "Rodapé",
+      "type": "rich",
+      "max": 600,
+      "default": "Alfaiataria para mulheres. Marca fictícia, criada para demonstração."
+    },
+    {
+      "key": "contact_email",
+      "label": "E-mail de atendimento",
+      "group": "Contato",
+      "type": "line",
+      "max": 120,
+      "default": ""
+    },
+    {
+      "key": "contact_whatsapp",
+      "label": "WhatsApp (com DDD)",
+      "group": "Contato",
+      "type": "line",
+      "max": 30,
+      "default": ""
+    },
+    {
+      "key": "contact_hours",
+      "label": "Horário de atendimento",
+      "group": "Contato",
+      "type": "line",
+      "max": 120,
+      "default": "Segunda a sexta, das 9h às 18h"
+    },
+    {
+      "key": "company_info",
+      "label": "Razão social e CNPJ",
+      "help": "Obrigatório pelo Código de Defesa do Consumidor (Decreto 7.962/2013).",
+      "group": "Rodapé",
+      "type": "line",
+      "max": 200,
+      "default": "Loja de demonstração, sem CNPJ. Nenhum pedido é enviado."
+    },
+    {
+      "key": "instagram",
+      "label": "Instagram (endereço completo)",
+      "group": "Redes sociais",
+      "type": "line",
+      "max": 200,
+      "default": ""
+    }
+  ],
+  "pages": [
+    {
+      "handle": "sobre",
+      "label": "História",
+      "title": "História",
+      "default": "Vincelle é uma marca fictícia de alfaiataria feminina, criada para demonstrar esta loja.\n\nO nome junta duas palavras. Vinco é a dobra passada a ferro que dá o caimento da calça. Elle é ela, em francês. O V da marca é a lapela de um blazer aberto.\n\nA coleção tem dezesseis peças em cinco categorias, todas com modelagem feminina. Camelo, bronze, cinza e cru aparecem em quase todas, então o casaco de uma serve na calça da outra.\n\nAs fotos são de bancos de imagem gratuitos e as peças não estão à venda."
+    },
+    {
+      "handle": "medidas",
+      "label": "Medidas",
+      "title": "Qual é o meu tamanho",
+      "default": "Meça por cima de uma roupa fina, com a fita justa, sem apertar. As medidas são do corpo, em centímetros.\n\nPP: busto 80 a 84, cintura 62 a 66, quadril 88 a 92.\n\nP: busto 85 a 89, cintura 67 a 71, quadril 93 a 97.\n\nM: busto 90 a 95, cintura 72 a 77, quadril 98 a 103.\n\nG: busto 96 a 101, cintura 78 a 83, quadril 104 a 109.\n\nGG: busto 102 a 108, cintura 84 a 90, quadril 110 a 116.\n\nFicou entre dois tamanhos? Em casacos e blazers, escolha o maior.\n\nTabela de demonstração."
+    },
+    {
+      "handle": "contato",
+      "label": "Contato",
+      "title": "Fale conosco",
+      "default": "Estamos à disposição para ajudar. Use os canais abaixo."
+    },
+    {
+      "handle": "politica-de-privacidade",
+      "label": "Política de privacidade",
+      "title": "Política de privacidade",
+      "legal": true,
+      "default": "[MODELO — revise este texto com o seu jurídico antes de abrir a loja. Ele não é um texto final.]\n\nEsta política explica quais dados pessoais coletamos, para quê, por quanto tempo os guardamos e como você pode exercer seus direitos previstos na Lei Geral de Proteção de Dados (Lei 13.709/2018).\n\nDados coletados: nome, e-mail, telefone, CPF e endereço, para processar pedidos, entregar produtos, emitir nota fiscal e prestar atendimento.\n\nPara falar sobre seus dados, entre em contato pelos canais da página de contato."
+    },
+    {
+      "handle": "trocas-e-devolucoes",
+      "label": "Trocas e devoluções",
+      "title": "Trocas e devoluções",
+      "legal": true,
+      "default": "[MODELO — revise este texto com o seu jurídico antes de abrir a loja. Ele não é um texto final.]\n\nCompras feitas pela internet podem ser canceladas em até 7 dias corridos a partir do recebimento (art. 49 do Código de Defesa do Consumidor), com devolução integral do valor pago.\n\nPara solicitar troca ou devolução, entre em contato informando o número do pedido."
+    },
+    {
+      "handle": "termos-de-uso",
+      "label": "Termos de uso",
+      "title": "Termos de uso",
+      "legal": true,
+      "default": "[MODELO — revise este texto com o seu jurídico antes de abrir a loja. Ele não é um texto final.]\n\nAo usar este site você concorda com estes termos. Preços e disponibilidade podem mudar sem aviso; o valor válido é o exibido no momento da finalização do pedido."
+    }
+  ]
+}

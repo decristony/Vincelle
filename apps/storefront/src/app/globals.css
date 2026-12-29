@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@import "../themes/aurora/theme.css";
+@import "../themes/geada/theme.css";
+@import "../themes/vincelle/theme.css";
+@import "../themes/terra/theme.css";
+
+/*
+ * Ponte entre os tokens do tema (--sf-*) e o Tailwind.
+ * --sf-primary, --sf-on-primary, --sf-accent... chegam do painel (Aparência da loja).
+ */
+@theme inline {
+  --color-bg: var(--sf-bg);
+  --color-fg: var(--sf-fg);
+  --color-muted: var(--sf-muted);
+  --color-line: var(--sf-line);
+  --color-surface: var(--sf-surface);
+  --color-primary: var(--sf-primary, #1f3a5f);
+  --color-on-primary: var(--sf-on-primary, #ffffff);
+  --color-accent: var(--sf-accent, #d9472b);
+  --color-on-accent: var(--sf-on-accent, #ffffff);
+  --color-header: var(--sf-header_bg, var(--sf-bg));
+  --color-on-header: var(--sf-on-header_bg, var(--sf-fg));
+  --color-announce: var(--sf-announcement_bg, var(--sf-primary));
+  --color-on-announce: var(--sf-on-announcement_bg, #ffffff);
+  --font-display: var(--sf-font-display);
+  --font-body: var(--sf-font-body);
+  --radius-card: var(--sf-radius-card);
+  --radius-btn: var(--sf-radius-btn);
+  --radius-field: var(--sf-radius-field);
+}
+
+@layer base {
+  html { background: var(--sf-bg); color: var(--sf-fg); -webkit-text-size-adjust: 100%; }
+  body { font-family: var(--sf-font-body); min-height: 100dvh; display: flex; flex-direction: column; }
+  :focus-visible { outline: 3px solid var(--sf-primary); outline-offset: 2px; }
+  ::selection { background: var(--sf-primary); color: var(--sf-on-primary); }
+  @media (prefers-reduced-motion: reduce) {
+    *, ::before, ::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  }
+}
+
+@layer components {
+  .sf-container { width: 100%; max-width: var(--sf-container); margin-inline: auto; padding-inline: 1rem; }
+  @media (min-width: 768px) { .sf-container { padding-inline: 2rem; } }
+  .sf-display { font-family: var(--sf-font-display); }
+  .sf-heading { font-family: var(--sf-font-display); }
+  .sf-btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+    min-height: 44px; padding: .65rem 1.4rem; border-radius: var(--sf-radius-btn);
+    background: var(--sf-primary); color: var(--sf-on-primary); transition: filter .15s;
+  }
+  .sf-btn:hover { filter: brightness(1.08); }
+  .sf-btn:disabled { opacity: .5; cursor: not-allowed; filter: none; }
+  .sf-btn-ghost { background: transparent; color: var(--sf-fg); box-shadow: inset 0 0 0 1.5px currentColor; }
+  .sf-field {
+    width: 100%; min-height: 44px; padding: .55rem .8rem; border-radius: var(--sf-radius-field);
+    background: var(--sf-surface); border: 1px solid var(--sf-line); color: var(--sf-fg);
+  }
+  .sf-link { text-decoration: underline; text-underline-offset: 3px; }
+  .sf-card { border-radius: var(--sf-radius-card); }
+  .sf-card-media { border-radius: var(--sf-radius-card); overflow: hidden; }
+  .sf-skip { position: absolute; left: -9999px; }
+  .sf-skip:focus { left: 1rem; top: 1rem; z-index: 100; background: var(--sf-bg); padding: .5rem 1rem; }
+}
