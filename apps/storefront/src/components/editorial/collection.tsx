@@ -4,6 +4,7 @@ import { addTransitionType, startTransition, useDeferredValue, useMemo, useState
 import type { Piece } from "@/lib/editorial"
 import { SearchIcon } from "../app/icons"
 import { PieceGrid } from "./card"
+import { Pick } from "./pick"
 import { Words } from "./words"
 
 const ORDERS = [["destaque", "Destaques"], ["novas", "Novidades"], ["menor", "Menor preço"], ["maior", "Maior preço"]] as const
@@ -61,9 +62,7 @@ export function Collection({ pieces, categories, season, title, text }: { pieces
               <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true"><path d="M1 4.500h7M12 4.500h3M1 11.500h3M8 11.500h7" /><circle cx="10" cy="4.500" r="1.800" /><circle cx="6" cy="11.500" r="1.800" /></svg>
               Filtros{extra > 0 && ` (${extra})`}
             </button>
-            <label className="ed-control ed-order"><span className="sr-only">Ordenar por</span>
-              <select value={order} onChange={(e) => { const to = e.target.value as Order; change(() => setOrder(to)) }}>{ORDERS.map(([k, l]) => <option key={k} value={k}>{l}</option>)}</select>
-            </label>
+            <Pick label="Ordenar por" value={order} options={ORDERS} onChange={(to) => change(() => setOrder(to))} />
           </div>
           {open && (
             <div id="ed-filtros" className="ed-filters">

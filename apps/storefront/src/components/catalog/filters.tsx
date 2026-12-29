@@ -24,12 +24,19 @@ export function CatalogFilters({ basePath, params, count, compact = false }: Pro
         <input type="checkbox" name="estoque" value="1" defaultChecked={params.estoque === "1"} className="h-4 w-4 accent-[var(--sf-primary)]" />
         Só disponíveis
       </label>
-      <label className="flex flex-col gap-1 text-sm">
-        Ordenar por
-        <select name="ordem" defaultValue={params.sort ?? "relevancia"} className="sf-field !min-h-10 !py-1.5">
-          {SORTS.map((s) => <option key={s.key} value={s.key}>{s.label}</option>)}
-        </select>
-      </label>
+      {compact ? (
+        <fieldset className="bt-sort">
+          <legend>Ordenar por</legend>
+          {SORTS.map((s) => <label key={s.key}><input type="radio" name="ordem" value={s.key} defaultChecked={s.key === (params.sort ?? "relevancia")} /><span>{s.label}</span></label>)}
+        </fieldset>
+      ) : (
+        <label className="flex flex-col gap-1 text-sm">
+          Ordenar por
+          <select name="ordem" defaultValue={params.sort ?? "relevancia"} className="sf-field !min-h-10 !py-1.5">
+            {SORTS.map((s) => <option key={s.key} value={s.key}>{s.label}</option>)}
+          </select>
+        </label>
+      )}
       <button type="submit" className="sf-btn !min-h-10 !py-1.5">Aplicar</button>
       {active && <Link href={params.q ? `${basePath}?q=${encodeURIComponent(params.q)}` : basePath} className="sf-link self-center text-sm">Limpar filtros</Link>}
     </form>
