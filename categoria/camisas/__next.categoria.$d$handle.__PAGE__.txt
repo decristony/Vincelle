@@ -1,0 +1,31 @@
+2:"$Sreact.fragment"
+3:"/Vincelle/_next/static/chunks/12zzghlqdi8c5.js"
+4:"/Vincelle/_next/static/chunks/3zeejhb-rcfql.js"
+5:"/Vincelle/_next/static/chunks/3wz_-ox-lcgim.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+e:"/Vincelle/_next/static/chunks/3d2asyuqi5z0l.js"
+f:I[53666,["$3","$4","$5","$e"],"Catalog"]
+10:I[22016,["$3","$4","$5","$e"],""]
+11:I[97367,["$3","$4","$5"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$3","$4","$5"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$3","$4","$5"],"$17"]
+19:I[27201,["$3","$4","$5"],"IconMark"]
+9:X
+9:C
+a:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$Lf",null,{"basePath":"/categoria/camisas","title":"Camisas","entries":[{"piece":{"id":"prod_01MB106K3NCRYV73J7NH2G2H47","handle":"blusa-pregas","title":"Blusa Botoeira","ref":"014","category":"Camisas","photo":"/fotos/04_1500.webp","second":"/fotos/05_1500.webp","amount":890,"original":890,"currency":"brl","color":"Marfim","hex":"#d9c8a8","isNew":false,"available":true,"sizes":[{"label":"PP","variant":"variant_01MB106KKJFEKQ3FQD3RD8XDDQ","ok":true},{"label":"P","variant":"variant_01MB106KKJEZJEZ358R8QGQ1XK","ok":true},{"label":"M","variant":"variant_01MB106KKK2AWPGP349SJXBSW5","ok":true},{"label":"G","variant":"variant_01MB106KKKZ9H3W2CQYE0FJ3GN","ok":true},{"label":"GG","variant":"variant_01MB106KKKW6KBJBWFWC7ZTXDN","ok":true}],"mark":null},"created":"2026-12-29T13:35:25.838Z","words":"Blusa Botoeira Pregas costuradas na frente e babado estreito em volta dos botões.\n\nO mesmo babado fecha o punho. Camisas"},{"piece":{"id":"prod_01MB106K3P8RDAX1MMX599KV8N","handle":"camisa-crua","title":"Camisa Varanda","ref":"003","category":"Camisas","photo":"/fotos/22_1500.webp","second":"/fotos/23_1500.webp","amount":690,"original":690,"currency":"brl","color":"Cru","hex":"#e8e2d6","isNew":false,"available":true,"sizes":[{"label":"PP","variant":"variant_01MB106KM0NSND95T7CM5H2NGH","ok":true},{"label":"P","variant":"variant_01MB106KM0DJ7JY69NCE2SXX69","ok":true},{"label":"M","variant":"variant_01MB106KM19CE2HX865QG6X5E4","ok":true},{"label":"G","variant":"variant_01MB106KM1DDA4429MCG8X9SHT","ok":true},{"label":"GG","variant":"variant_01MB106KM1RAPQDRSAPFBFPZ47","ok":true}],"mark":null},"created":"2026-12-29T13:35:25.838Z","words":"Camisa Varanda Camisa ampla, com bolso no peito e punho largo.\n\nUse fechada até em cima ou aberta sobre uma regata. Camisas"},{"piece":{"id":"prod_01MB106K3PMH8WTTXKYQRE00MM","handle":"camisa-popeline","title":"Camisa Primeira Hora","ref":"010","category":"Camisas","photo":"/fotos/37_1500.webp","second":"/fotos/38_1500.webp","amount":590,"original":590,"currency":"brl","color":"Branco","hex":"#f4f2ef","isNew":false,"available":true,"sizes":[{"label":"PP","variant":"variant_01MB106KKQE7SHMFBJX9FVX0A8","ok":true},{"label":"P","variant":"variant_01MB106KKRG0DBX1PMYQZW33HW","ok":true},{"label":"M","variant":"variant_01MB106KKRSJS1E8K4A5K9NCGA","ok":true},{"label":"G","variant":"variant_01MB106KKR4NFXQXPGS1AZCTYV","ok":true},{"label":"GG","variant":"variant_01MB106KKS455E9Q96ZA0MZSFJ","ok":true}],"mark":{"x":62,"y":32}},"created":"2026-12-29T13:35:25.838Z","words":"Camisa Primeira Hora Camisa branca de gola firme e punho que dobra sem desmontar.\n\nPode ir para dentro da calça ou com um nó na cintura. Camisas"}],"above":["$","nav",null,{"aria-label":"Você está em","className":"text-muted mb-4 text-sm","children":["$","ol",null,{"className":"flex flex-wrap gap-1","children":[["$","li",null,{"className":"flex gap-1","children":["$","$L10",null,{"href":"/","className":"hover:underline","children":"Início"}]}],["$","li",null,{"className":"flex gap-1","children":[["$","span",null,{"aria-hidden":"true","children":"/"}],["$","span",null,{"aria-current":"page","children":"Camisas"}]]}]]}]}],"intro":"","empty":["$","p",null,{"className":"text-muted","children":"Nenhuma peça encontrada com esses filtros."}]}],[["$","script","script-0",{"src":"/Vincelle/_next/static/chunks/3d2asyuqi5z0l.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"handle","t":"d","k":"camisas","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$9","s":"$a"},"c":"$Qd"}]]
+1:[["children",{"s":"categoria","h":262208,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f7f5f1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Camisas | Vincelle"}],["$","link","1",{"rel":"manifest","href":"/Vincelle/manifest.webmanifest"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"Vincelle"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","meta","6",{"property":"og:title","content":"Camisas | Vincelle"}],["$","meta","7",{"property":"og:site_name","content":"Vincelle"}],["$","meta","8",{"property":"og:locale","content":"pt_BR"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"Camisas | Vincelle"}],["$","link","12",{"rel":"icon","href":"/Vincelle/icones/aba.png"}],["$","link","13",{"rel":"apple-touch-icon","href":"/Vincelle/icones/180.png"}],["$","$L19","14",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$a"}},"u":"$@1b","b":"-9HCOrdJBePCtHB3ni8aE"}
+13:null
+1b:true
+a:300
+a:C
+c:"$undefined"
+8:"$undefined"
+1a:"$undefined"
+14:"$undefined"
