@@ -166,12 +166,12 @@
   .ed-heart::before { content: ""; position: absolute; inset: 5px; border-radius: 50%; background: var(--sf-bg); }
   .ed-heart svg { position: relative; width: 17px; height: 17px; }
   .ed-quick { display: none; }
-  .ed-card-copy { display: grid; gap: 4px; margin-top: 13px; font-size: 14px; }
+  .ed-card-copy { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; margin-top: 13px; font-size: 14px; }
   .ed-card-copy h3 { font-weight: 500; line-height: 1.35; }
   .ed-card-copy h3 a::after { content: ""; position: absolute; inset: 0; z-index: 1; }
   .ed-card-copy h3 a:hover { color: var(--argila); }
-  .ed-price { font-weight: 500; font-variant-numeric: tabular-nums; }
-  .ed-price s { margin-left: 8px; color: var(--sf-muted); font-size: 13px; font-weight: 400; }
+  .ed-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; font-weight: 500; font-variant-numeric: tabular-nums; }
+  .ed-price s { color: var(--sf-muted); font-size: 13px; font-weight: 400; }
   .ed-color { display: flex; align-items: center; justify-content: space-between; color: var(--sf-muted); font-size: 13px; }
   .ed-color i { width: 18px; height: 18px; border: 2px solid var(--sf-bg); border-radius: 50%; box-shadow: 0 0 0 1px var(--argila); }
 
@@ -462,7 +462,8 @@
     .ed-grid { gap: 48px 24px; }
     .ed-card-copy { grid-template-columns: 1fr auto; gap: 6px 12px; }
     .ed-card-copy .ed-price { text-align: right; }
-    .ed-price s { display: block; margin: 0; }
+    .ed-card-copy .ed-price { display: block; }
+    .ed-price s { display: block; }
     .ed-color, .ed-card-copy .bt-error { grid-column: 1 / -1; }
     .ed-looks-list { gap: 64px; margin-inline: -24px; padding-inline: 24px; scroll-padding-inline: 24px; }
     .ed-look-buy { padding: 20px; }
