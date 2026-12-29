@@ -1,0 +1,1 @@
+import{Fr as e,Ir as t,Is as n,Kd as r,af as i}from"./index-BHRSTvsH.js";var a=i(r(),1),o=()=>{let{isInstalled:r,isLoading:i}=t(e),o=n();return(0,a.useEffect)(()=>{!i&&!r&&o(-1)},[r,i,o]),r};export{o as t};

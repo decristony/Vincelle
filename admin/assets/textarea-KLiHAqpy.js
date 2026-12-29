@@ -1,1 +1,0 @@
-import{Kd as e,Nl as t,af as n,qd as r}from"./index-ig7uqHkA.js";var i=n(e()),a=i.forwardRef(({className:e,...n},a)=>i.createElement(`textarea`,{ref:a,className:r(t,`txt-small min-h-[60px] w-full px-2 py-1.5`,e),...n}));a.displayName=`Textarea`;export{a as t};

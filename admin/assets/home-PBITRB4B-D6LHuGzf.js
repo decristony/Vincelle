@@ -1,1 +1,0 @@
-import{Is as e,Kd as t,Xd as n,af as r,vs as i,ys as a}from"./index-ig7uqHkA.js";var o=r(t(),1),s=n(),c=()=>{let t=e(),{hasPermission:n,isLoading:r}=i(),c=(0,o.useMemo)(()=>a.find(e=>n(e.permission))?.to??`/settings/profile`,[n]);return(0,o.useEffect)(()=>{r||t(c,{replace:!0})},[r,c,t]),(0,s.jsx)(`div`,{})};export{c as Component};
